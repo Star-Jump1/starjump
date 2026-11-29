@@ -1,86 +1,86 @@
 {
-  "created": 1795894034,
-  "created_iso": "2026-11-28T19:27:14.207764+00:00",
+  "created": 1795980410,
+  "created_iso": "2026-11-29T19:26:50.260081+00:00",
   "items": [
     {
-      "headline": "Daily pill cuts bad cholesterol by up to 65% and wins approval",
-      "original": "New once-daily pill slashes “bad” cholesterol by up to 65%",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
-      "source": "sciencedaily.com",
+      "headline": "FDA approves Siemens Healthineers blood test for multiple sclerosis",
+      "original": "FDA signs off on Siemens Healthineers next gen multiple sclerosis blood test",
+      "url": "https://www.fiercebiotech.com/medtech/fda-signs-siemens-healthineers-next-gen-multiple-sclerosis-blood-test",
+      "source": "fiercebiotech.com",
       "paywall": false,
-      "why": "Newly approved drug with concrete 65% cholesterol cut and no needles"
+      "why": "Concrete regulatory approval for a new diagnostic test"
     },
     {
-      "headline": "US trial shows cheap liquid halts tooth decay without drilling or needles",
-      "original": "This Simple Liquid Can Stop Tooth Decay Without Drilling or Needles",
-      "url": "https://scitechdaily.com/this-simple-liquid-can-stop-tooth-decay-without-drilling-or-needles/",
-      "source": "scitechdaily.com",
+      "headline": "Kymera's oral eczema pill hits goal in phase 2b trial",
+      "original": "Kymera’s oral eczema drug impresses analysts with Dupixent-like phase 2 efficacy",
+      "url": "https://www.fiercebiotech.com/biotech/kymeras-oral-eczema-drug-impresses-analysts-dupixent-phase-2-efficacy",
+      "source": "fiercebiotech.com",
       "paywall": false,
-      "why": "Clinical evidence of a cheap, simple treatment that works"
+      "why": "Positive trial result for a pill that could replace injections"
     },
     {
-      "headline": "Electric Volvo haul trucks start work at major UK construction site",
-      "original": "Volvo A40 Electric articulated haul trucks get to work in the UK",
-      "url": "https://electrek.co/2026/11/27/volvo-a40-electric-articulated-haul-trucks-get-to-work-in-the-uk/",
-      "source": "electrek.co",
+      "headline": "Finnish allergy treatment gives lasting relief from birch pollen in trial",
+      "original": "Finnish biotech delivers durable symptom relief in phase 2 birch pollen allergy trial",
+      "url": "https://www.fiercebiotech.com/biotech/desentum-delivers-durable-symptom-relief-phase-2-birch-pollen-allergy-trial",
+      "source": "fiercebiotech.com",
       "paywall": false,
-      "why": "British building project using working electric machinery, matching past picks"
+      "why": "Phase 2 trial hit its main goal"
     },
     {
-      "headline": "Norwegian electric bulk carrier, the world's largest, launches with 23.5 MWh battery",
-      "original": "World’s largest electric bulk cargo shop packs MASSIVE 23.5 MWh battery",
-      "url": "https://electrek.co/2026/11/27/worlds-largest-electric-bulk-cargo-shop-packs-massive-23-5-mwh-battery/",
-      "source": "electrek.co",
-      "paywall": false,
-      "why": "A real world first in clean shipping technology"
-    },
-    {
-      "headline": "Gridserve secures £420m financing to expand UK electric car charging",
-      "original": "GRIDSERVE Secures £420 Million Financing to Strengthen Leadership Position in EV Charging & Support Next Phase of Growth",
-      "url": "https://cleantechnica.com/2026/11/27/gridserve-secures-420-million-financing-to-strengthen-leadership-position-in-ev-charging-support-next-phase-of-growth/",
+      "headline": "BYD's overseas sales more than double in October, up 103%",
+      "original": "BYD’s Sales Abroad Up 103% in October",
+      "url": "https://cleantechnica.com/2026/11/28/byds-sales-abroad-up-103-in-october/",
       "source": "cleantechnica.com",
       "paywall": false,
-      "why": "Private investment in British infrastructure, a deal already signed"
+      "why": "Record trade growth with a clear number"
     },
     {
-      "headline": "HS2 finishes 3.4km Buckinghamshire cutting in record year for earthworks",
-      "original": "HS2 completes earthworks project through Buckinghamshire",
-      "url": "https://www.railadvent.co.uk/2026/11/hs2-finishes-two-mile-long-bucks-railway-cutting-in-record-year-for-earthworks.html",
+      "headline": "Helsinki opens one of the world's most scenic tram routes",
+      "original": "Škoda trams operate one of the world’s most beautiful tram routes",
+      "url": "https://www.railadvent.co.uk/2026/11/skoda-trams-operate-one-of-the-worlds-most-beautiful-tram-routes.html",
       "source": "railadvent.co.uk",
       "paywall": false,
-      "why": "British construction completed, with numbers and a record year"
+      "why": "Rail infrastructure built and opened in Finland"
     },
     {
-      "headline": "World's first hydrogen hybrid cruise ship Viking Libra is ready for guests",
-      "original": "Hybrid hydrogen cruise ship is ready to take on 998 guests",
-      "url": "https://newatlas.com/marine/viking-libra-hydrogen-cruise-ship/",
-      "source": "newatlas.com",
+      "headline": "Amtrak carries record number of passengers in 2026 financial year",
+      "original": "Amtrak reports record passenger numbers",
+      "url": "https://www.railadvent.co.uk/2026/11/amtrak-reports-record-passenger-numbers.html",
+      "source": "railadvent.co.uk",
       "paywall": false,
-      "why": "A finished clean-tech first with a concrete capacity figure"
+      "why": "Record result for rail travel"
     },
     {
-      "headline": "In Germany, solar output tops 100 TWh, nearly triple a decade ago",
-      "original": "Germany’s solar generation tops 100 TWh in 2026",
-      "url": "https://www.pv-magazine.com/2026/11/28/germanys-solar-generation-tops-100-twh-in-2026/",
-      "source": "pv-magazine.com",
+      "headline": "In Switzerland, AI-guided robot dog completes 10km Alpine hike alone",
+      "original": "AI helps a robot dog go on a solo hike in the Swiss Alps",
+      "url": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html",
+      "source": "techxplore.com",
       "paywall": false,
-      "why": "Clean power growth backed by hard numbers"
+      "why": "Technology that works, with a concrete achievement"
     },
     {
-      "headline": "Take That top UK album chart with Dreamers for tenth time",
-      "original": "Take That say 10th number one album feels as special as first",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyj7wy7j5go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "headline": "US electric lorry maker Harbinger raises $240m in new funding",
+      "original": "Harbinger scores $340M in latest funding rounds [update]",
+      "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/",
+      "source": "electrek.co",
       "paywall": false,
-      "why": "British cultural win, a record-style achievement"
+      "why": "Private investment in building things"
     },
     {
-      "headline": "British cricket tech firm Hitz raises £5m at £12m valuation",
-      "original": "Cricket tech startup Hitz hits £12m valuation with £5m fundraising drive",
-      "url": "https://www.business-live.co.uk/enterprise/cricket-tech-startup-hitz-hits-34975188",
-      "source": "business-live.co.uk",
+      "headline": "Midlands council and E.ON scan homes by drone to find heat loss",
+      "original": "Midlands homes scanned by drones in 'world first'",
+      "url": "https://www.birminghammail.co.uk/news/midlands-news/midlands-homes-scanned-drones-world-34983577",
+      "source": "birminghammail.co.uk",
       "paywall": false,
-      "why": "UK startup growing with private investment already raised"
+      "why": "British private partnership with a first of its kind project"
+    },
+    {
+      "headline": "Gosforth phone box turned into a life-saving public defibrillator",
+      "original": "New future for Gosforth High Street phone box refurbished into a life-saver",
+      "url": "https://www.chroniclelive.co.uk/news/north-east-news/new-future-gosforth-high-street-34964149",
+      "source": "chroniclelive.co.uk",
+      "paywall": false,
+      "why": "British human-interest story with a completed, concrete result"
     }
   ]
 }
