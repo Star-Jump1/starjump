@@ -1,86 +1,86 @@
 {
-  "created": 1795980410,
-  "created_iso": "2026-11-29T19:26:50.260081+00:00",
+  "created": 1796067309,
+  "created_iso": "2026-11-30T19:35:09.064166+00:00",
   "items": [
     {
-      "headline": "FDA approves Siemens Healthineers blood test for multiple sclerosis",
-      "original": "FDA signs off on Siemens Healthineers next gen multiple sclerosis blood test",
-      "url": "https://www.fiercebiotech.com/medtech/fda-signs-siemens-healthineers-next-gen-multiple-sclerosis-blood-test",
+      "headline": "Lung cancer drug beats Keytruda in global trial with 30% lower risk",
+      "original": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
+      "url": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
       "source": "fiercebiotech.com",
       "paywall": false,
-      "why": "Concrete regulatory approval for a new diagnostic test"
+      "why": "Concrete phase 3 win over the standard treatment, with a number."
     },
     {
-      "headline": "Kymera's oral eczema pill hits goal in phase 2b trial",
-      "original": "Kymera’s oral eczema drug impresses analysts with Dupixent-like phase 2 efficacy",
-      "url": "https://www.fiercebiotech.com/biotech/kymeras-oral-eczema-drug-impresses-analysts-dupixent-phase-2-efficacy",
+      "headline": "NHS to offer pioneering test for cancer of unknown origin to thousands",
+      "original": "Thousands eligible for ‘pioneering’ new cancer test on the NHS",
+      "url": "https://www.independent.co.uk/news/uk/home-news/nhs-blood-test-advanced-cancer-b3093483.html",
+      "source": "Independent",
+      "paywall": false,
+      "why": "British NHS rollout of a new cancer test, similar to past picks."
+    },
+    {
+      "headline": "In four European countries, AI finds 209 hidden lung cancers on X-rays",
+      "original": "AI helps spot unsuspected cancers in the lungs on routine chest X-rays",
+      "url": "https://medicalxpress.com/news/2026-11-ai-unsuspected-cancers-lungs-routine.html",
+      "source": "medicalxpress.com",
+      "paywall": false,
+      "why": "Real-world result across 41 hospitals, with a concrete count."
+    },
+    {
+      "headline": "Cambridge quantum firm Riverlane hits $1.2bn value with $140m raise",
+      "original": "Riverlane hits $1.2bn valuation with $140m Series D backed by NVIDIA and AMD",
+      "url": "https://www.uktech.news/news/riverlane-hits-1-2bn-valuation-with-140m-series-d-backed-by-nvidia-and-amd-20261130",
+      "source": "uktech.news",
+      "paywall": false,
+      "why": "British tech firm completes a major private investment round."
+    },
+    {
+      "headline": "In Taiwan, voters back nuclear power and an end to the phase-out",
+      "original": "Taiwan votes in favour of return to nuclear energy",
+      "url": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy",
+      "source": "world-nuclear-news.org",
+      "paywall": false,
+      "why": "Concrete referendum result favouring nuclear energy."
+    },
+    {
+      "headline": "US battery storage grows 49% in a year, adding 18.2 GW",
+      "original": "US battery fleet grows 49% with 18.2 GW added in 12 months, says EIA",
+      "url": "https://www.pv-magazine.com/2026/11/30/us-battery-fleet-grows-49-with-18-2-gw-added-in-12-months-says-eia/",
+      "source": "pv-magazine.com",
+      "paywall": false,
+      "why": "Hard numbers showing clean energy storage scaling quickly."
+    },
+    {
+      "headline": "£20m Cambridge hub opens, using lab-grown mini organs to test medicines",
+      "original": "Lab-grown human organs to support treatment research in new £20M Cambridge hub",
+      "url": "https://www.fiercebiotech.com/medtech/lab-grown-human-organs-support-treatment-research-new-ps20m-cambridge-hub",
       "source": "fiercebiotech.com",
       "paywall": false,
-      "why": "Positive trial result for a pill that could replace injections"
+      "why": "British lab built and opened, with a clear research use."
     },
     {
-      "headline": "Finnish allergy treatment gives lasting relief from birch pollen in trial",
-      "original": "Finnish biotech delivers durable symptom relief in phase 2 birch pollen allergy trial",
-      "url": "https://www.fiercebiotech.com/biotech/desentum-delivers-durable-symptom-relief-phase-2-birch-pollen-allergy-trial",
-      "source": "fiercebiotech.com",
+      "headline": "In India, solar installations reach 35.2 GW in nine months of 2026",
+      "original": "India installs 35.2 GW of solar in first nine months of 2026",
+      "url": "https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026/",
+      "source": "pv-magazine.com",
       "paywall": false,
-      "why": "Phase 2 trial hit its main goal"
+      "why": "Large measured clean power build-out with concrete figures."
     },
     {
-      "headline": "BYD's overseas sales more than double in October, up 103%",
-      "original": "BYD’s Sales Abroad Up 103% in October",
-      "url": "https://cleantechnica.com/2026/11/28/byds-sales-abroad-up-103-in-october/",
-      "source": "cleantechnica.com",
-      "paywall": false,
-      "why": "Record trade growth with a clear number"
-    },
-    {
-      "headline": "Helsinki opens one of the world's most scenic tram routes",
-      "original": "Škoda trams operate one of the world’s most beautiful tram routes",
-      "url": "https://www.railadvent.co.uk/2026/11/skoda-trams-operate-one-of-the-worlds-most-beautiful-tram-routes.html",
-      "source": "railadvent.co.uk",
-      "paywall": false,
-      "why": "Rail infrastructure built and opened in Finland"
-    },
-    {
-      "headline": "Amtrak carries record number of passengers in 2026 financial year",
-      "original": "Amtrak reports record passenger numbers",
-      "url": "https://www.railadvent.co.uk/2026/11/amtrak-reports-record-passenger-numbers.html",
-      "source": "railadvent.co.uk",
-      "paywall": false,
-      "why": "Record result for rail travel"
-    },
-    {
-      "headline": "In Switzerland, AI-guided robot dog completes 10km Alpine hike alone",
-      "original": "AI helps a robot dog go on a solo hike in the Swiss Alps",
-      "url": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html",
+      "headline": "In Georgia, Waffle House cuts cooling energy 40% with salt-based air conditioning",
+      "original": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
       "source": "techxplore.com",
       "paywall": false,
-      "why": "Technology that works, with a concrete achievement"
+      "why": "Working technology with a measured saving in a real site."
     },
     {
-      "headline": "US electric lorry maker Harbinger raises $240m in new funding",
-      "original": "Harbinger scores $340M in latest funding rounds [update]",
-      "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/",
-      "source": "electrek.co",
+      "headline": "Greater Anglia trains named most reliable of their type for sixth year",
+      "original": "Greater Anglia train voted most reliable of its type at industry awards",
+      "url": "https://www.railadvent.co.uk/2026/11/greater-anglia-train-voted-most-reliable-of-its-type-at-industry-awards.html",
+      "source": "railadvent.co.uk",
       "paywall": false,
-      "why": "Private investment in building things"
-    },
-    {
-      "headline": "Midlands council and E.ON scan homes by drone to find heat loss",
-      "original": "Midlands homes scanned by drones in 'world first'",
-      "url": "https://www.birminghammail.co.uk/news/midlands-news/midlands-homes-scanned-drones-world-34983577",
-      "source": "birminghammail.co.uk",
-      "paywall": false,
-      "why": "British private partnership with a first of its kind project"
-    },
-    {
-      "headline": "Gosforth phone box turned into a life-saving public defibrillator",
-      "original": "New future for Gosforth High Street phone box refurbished into a life-saver",
-      "url": "https://www.chroniclelive.co.uk/news/north-east-news/new-future-gosforth-high-street-34964149",
-      "source": "chroniclelive.co.uk",
-      "paywall": false,
-      "why": "British human-interest story with a completed, concrete result"
+      "why": "British rail achievement, independently judged and repeated."
     }
   ]
 }
