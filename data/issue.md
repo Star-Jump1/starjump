@@ -1,5 +1,5 @@
 Issue: 1 December 2026
-Status: ready
+Status: sent
 Subject: 
 Preview: 
 Intro: 
