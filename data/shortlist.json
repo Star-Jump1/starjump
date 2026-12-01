@@ -1,86 +1,86 @@
 {
-  "created": 1796067309,
-  "created_iso": "2026-11-30T19:35:09.064166+00:00",
+  "created": 1796157239,
+  "created_iso": "2026-12-01T20:33:59.283019+00:00",
   "items": [
     {
-      "headline": "Lung cancer drug beats Keytruda in global trial with 30% lower risk",
-      "original": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
-      "url": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
-      "source": "fiercebiotech.com",
-      "paywall": false,
-      "why": "Concrete phase 3 win over the standard treatment, with a number."
-    },
-    {
-      "headline": "NHS to offer pioneering test for cancer of unknown origin to thousands",
-      "original": "Thousands eligible for ‘pioneering’ new cancer test on the NHS",
-      "url": "https://www.independent.co.uk/news/uk/home-news/nhs-blood-test-advanced-cancer-b3093483.html",
-      "source": "Independent",
-      "paywall": false,
-      "why": "British NHS rollout of a new cancer test, similar to past picks."
-    },
-    {
-      "headline": "In four European countries, AI finds 209 hidden lung cancers on X-rays",
-      "original": "AI helps spot unsuspected cancers in the lungs on routine chest X-rays",
-      "url": "https://medicalxpress.com/news/2026-11-ai-unsuspected-cancers-lungs-routine.html",
-      "source": "medicalxpress.com",
-      "paywall": false,
-      "why": "Real-world result across 41 hospitals, with a concrete count."
-    },
-    {
-      "headline": "Cambridge quantum firm Riverlane hits $1.2bn value with $140m raise",
-      "original": "Riverlane hits $1.2bn valuation with $140m Series D backed by NVIDIA and AMD",
-      "url": "https://www.uktech.news/news/riverlane-hits-1-2bn-valuation-with-140m-series-d-backed-by-nvidia-and-amd-20261130",
-      "source": "uktech.news",
-      "paywall": false,
-      "why": "British tech firm completes a major private investment round."
-    },
-    {
-      "headline": "In Taiwan, voters back nuclear power and an end to the phase-out",
-      "original": "Taiwan votes in favour of return to nuclear energy",
-      "url": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy",
-      "source": "world-nuclear-news.org",
-      "paywall": false,
-      "why": "Concrete referendum result favouring nuclear energy."
-    },
-    {
-      "headline": "US battery storage grows 49% in a year, adding 18.2 GW",
-      "original": "US battery fleet grows 49% with 18.2 GW added in 12 months, says EIA",
-      "url": "https://www.pv-magazine.com/2026/11/30/us-battery-fleet-grows-49-with-18-2-gw-added-in-12-months-says-eia/",
-      "source": "pv-magazine.com",
-      "paywall": false,
-      "why": "Hard numbers showing clean energy storage scaling quickly."
-    },
-    {
-      "headline": "£20m Cambridge hub opens, using lab-grown mini organs to test medicines",
-      "original": "Lab-grown human organs to support treatment research in new £20M Cambridge hub",
-      "url": "https://www.fiercebiotech.com/medtech/lab-grown-human-organs-support-treatment-research-new-ps20m-cambridge-hub",
-      "source": "fiercebiotech.com",
-      "paywall": false,
-      "why": "British lab built and opened, with a clear research use."
-    },
-    {
-      "headline": "In India, solar installations reach 35.2 GW in nine months of 2026",
-      "original": "India installs 35.2 GW of solar in first nine months of 2026",
-      "url": "https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026/",
-      "source": "pv-magazine.com",
-      "paywall": false,
-      "why": "Large measured clean power build-out with concrete figures."
-    },
-    {
-      "headline": "In Georgia, Waffle House cuts cooling energy 40% with salt-based air conditioning",
-      "original": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
-      "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+      "headline": "British team sets efficiency record for printable solar film made roll to roll",
+      "original": "Printable solar film technology allows deployment on walls and lightweight roofs",
+      "url": "https://techxplore.com/news/2026-12-printable-solar-technology-deployment-walls.html",
       "source": "techxplore.com",
       "paywall": false,
-      "why": "Working technology with a measured saving in a real site."
+      "why": "British invention with a record result, with NPL and Sheffield involved"
     },
     {
-      "headline": "Greater Anglia trains named most reliable of their type for sixth year",
-      "original": "Greater Anglia train voted most reliable of its type at industry awards",
-      "url": "https://www.railadvent.co.uk/2026/11/greater-anglia-train-voted-most-reliable-of-its-type-at-industry-awards.html",
-      "source": "railadvent.co.uk",
+      "headline": "Lundbeck epilepsy drug cuts seizures in phase 3 trial",
+      "original": "Epilepsy med from Lundbeck’s $2.5B buyout of Longboard reduces seizures in phase 3",
+      "url": "https://www.fiercebiotech.com/biotech/epilepsy-med-center-lundbecks-225b-buyout-londboard-reduces-seizures-phase-3",
+      "source": "fiercebiotech.com",
       "paywall": false,
-      "why": "British rail achievement, independently judged and repeated."
+      "why": "Completed late-stage trial result for a medicine"
+    },
+    {
+      "headline": "In India, Rajasthan nuclear unit 8 reaches first criticality",
+      "original": "First criticality for Indian plant",
+      "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-indian-plant",
+      "source": "world-nuclear-news.org",
+      "paywall": false,
+      "why": "Reactor has started up; commercial operation due within months"
+    },
+    {
+      "headline": "US licenses world's first commercial laser uranium enrichment plant in Kentucky",
+      "original": "NRC issues licence for world's first commercial laser enrichment plant",
+      "url": "https://www.world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant",
+      "source": "world-nuclear-news.org",
+      "paywall": false,
+      "why": "Approval granted for a new nuclear fuel facility"
+    },
+    {
+      "headline": "In the US, renewables and storage added 20 times fossil and nuclear capacity",
+      "original": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
+      "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/",
+      "source": "electrek.co",
+      "paywall": false,
+      "why": "Clean power growth backed by official numbers"
+    },
+    {
+      "headline": "Worldwide AIDS deaths down nearly three quarters and new infections down two thirds",
+      "original": "On World AIDS Day 2026, the Evidence Is Clear: Humanity Is Winning the War on AIDS",
+      "url": "https://humanprogress.org/on-world-aids-day-2026-the-evidence-is-clear-humanity-is-winning-the-war-on-aids/",
+      "source": "humanprogress.org",
+      "paywall": false,
+      "why": "Long-run disease decline backed by numbers"
+    },
+    {
+      "headline": "Cygnus XL freighter delivers 11,000 pounds of cargo to space station",
+      "original": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
+      "source": "space.com",
+      "paywall": false,
+      "why": "Completed private spaceflight delivery"
+    },
+    {
+      "headline": "Researchers build AI chip that starts up in 65.7 milliseconds",
+      "original": "World's first AI system-on-chip reduces startup time to 65.7 milliseconds",
+      "url": "https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html",
+      "source": "techxplore.com",
+      "paywall": false,
+      "why": "Technology first with a concrete speed figure"
+    },
+    {
+      "headline": "County Antrim man reverses prediabetes with diet and exercise",
+      "original": "Man who lost two family members to diabetes reverses his own diagnosis",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym948yjyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "paywall": false,
+      "why": "British human-interest story of real personal achievement"
+    },
+    {
+      "headline": "Clearance starts on long-stalled New Chinatown site in Liverpool",
+      "original": "Clearance work under way at long-stalled New Chinatown site in Liverpool",
+      "url": "https://www.business-live.co.uk/commercial-property/clearance-work-under-way-long-34986312",
+      "source": "business-live.co.uk",
+      "paywall": false,
+      "why": "Work has begun on a stalled British development"
     }
   ]
 }
