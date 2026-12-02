@@ -1,86 +1,86 @@
 {
-  "created": 1796157239,
-  "created_iso": "2026-12-01T20:33:59.283019+00:00",
+  "created": 1796243462,
+  "created_iso": "2026-12-02T20:31:02.360888+00:00",
   "items": [
     {
-      "headline": "British team sets efficiency record for printable solar film made roll to roll",
-      "original": "Printable solar film technology allows deployment on walls and lightweight roofs",
-      "url": "https://techxplore.com/news/2026-12-printable-solar-technology-deployment-walls.html",
-      "source": "techxplore.com",
-      "paywall": false,
-      "why": "British invention with a record result, with NPL and Sheffield involved"
-    },
-    {
-      "headline": "Lundbeck epilepsy drug cuts seizures in phase 3 trial",
-      "original": "Epilepsy med from Lundbeck’s $2.5B buyout of Longboard reduces seizures in phase 3",
-      "url": "https://www.fiercebiotech.com/biotech/epilepsy-med-center-lundbecks-225b-buyout-londboard-reduces-seizures-phase-3",
-      "source": "fiercebiotech.com",
-      "paywall": false,
-      "why": "Completed late-stage trial result for a medicine"
-    },
-    {
-      "headline": "In India, Rajasthan nuclear unit 8 reaches first criticality",
-      "original": "First criticality for Indian plant",
-      "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-indian-plant",
-      "source": "world-nuclear-news.org",
-      "paywall": false,
-      "why": "Reactor has started up; commercial operation due within months"
-    },
-    {
-      "headline": "US licenses world's first commercial laser uranium enrichment plant in Kentucky",
-      "original": "NRC issues licence for world's first commercial laser enrichment plant",
-      "url": "https://www.world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant",
-      "source": "world-nuclear-news.org",
-      "paywall": false,
-      "why": "Approval granted for a new nuclear fuel facility"
-    },
-    {
-      "headline": "In the US, renewables and storage added 20 times fossil and nuclear capacity",
-      "original": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
-      "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/",
-      "source": "electrek.co",
-      "paywall": false,
-      "why": "Clean power growth backed by official numbers"
-    },
-    {
-      "headline": "Worldwide AIDS deaths down nearly three quarters and new infections down two thirds",
-      "original": "On World AIDS Day 2026, the Evidence Is Clear: Humanity Is Winning the War on AIDS",
-      "url": "https://humanprogress.org/on-world-aids-day-2026-the-evidence-is-clear-humanity-is-winning-the-war-on-aids/",
-      "source": "humanprogress.org",
-      "paywall": false,
-      "why": "Long-run disease decline backed by numbers"
-    },
-    {
-      "headline": "Cygnus XL freighter delivers 11,000 pounds of cargo to space station",
-      "original": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
-      "source": "space.com",
-      "paywall": false,
-      "why": "Completed private spaceflight delivery"
-    },
-    {
-      "headline": "Researchers build AI chip that starts up in 65.7 milliseconds",
-      "original": "World's first AI system-on-chip reduces startup time to 65.7 milliseconds",
-      "url": "https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html",
-      "source": "techxplore.com",
-      "paywall": false,
-      "why": "Technology first with a concrete speed figure"
-    },
-    {
-      "headline": "County Antrim man reverses prediabetes with diet and exercise",
-      "original": "Man who lost two family members to diabetes reverses his own diagnosis",
-      "url": "https://www.bbc.co.uk/news/articles/cwlym948yjyyo?at_medium=RSS&at_campaign=rss",
+      "headline": "AI tool predicting heart attacks ten years ahead approved for NHS use",
+      "original": "AI heart attack predictor approved for NHS use",
+      "url": "https://www.bbc.co.uk/news/videos/c9y7rv2r37gyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "paywall": false,
-      "why": "British human-interest story of real personal achievement"
+      "why": "British medical breakthrough, already approved, with potential to save thousands of lives."
     },
     {
-      "headline": "Clearance starts on long-stalled New Chinatown site in Liverpool",
-      "original": "Clearance work under way at long-stalled New Chinatown site in Liverpool",
-      "url": "https://www.business-live.co.uk/commercial-property/clearance-work-under-way-long-34986312",
-      "source": "business-live.co.uk",
+      "headline": "London-led trial finds malaria drug clears common STIs in 28 days",
+      "original": "Malaria prevention drug can clear common sexually transmitted infections in 28 days",
+      "url": "https://medicalxpress.com/news/2026-12-malaria-drug-common-sexually-transmitted.html",
+      "source": "medicalxpress.com",
       "paywall": false,
-      "why": "Work has begun on a stalled British development"
+      "why": "Completed trial of 5,436 pregnant women, led by LSHTM, with a clear result."
+    },
+    {
+      "headline": "In the EU, electric cars outsell petrol cars over a full year",
+      "original": "Fully electric cars just outsold gas cars over a year in an EU first",
+      "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+      "source": "electrek.co",
+      "paywall": false,
+      "why": "A first, backed by a 12-month sales trend."
+    },
+    {
+      "headline": "In China, Tianwan unit 7 nuclear reactor enters commercial operation",
+      "original": "Seventh unit at Tianwan site commissioned",
+      "url": "https://www.world-nuclear-news.org/articles/seventh-unit-at-tianwan-site-commissioned",
+      "source": "world-nuclear-news.org",
+      "paywall": false,
+      "why": "New reactor built, tested at full power and now running commercially."
+    },
+    {
+      "headline": "British Gas launches plug-in solar kits for UK households",
+      "original": "British Gas launches plug-in solar kits for UK households",
+      "url": "https://www.pv-magazine.com/2026/12/02/british-gas-launches-plug-in-solar-kits-for-uk-households/",
+      "source": "pv-magazine.com",
+      "paywall": false,
+      "why": "Real product launch following legalisation of plug-in solar in Britain."
+    },
+    {
+      "headline": "US Congress passes energy permitting reform to make building easier",
+      "original": "Congress passes energy permitting reform and it’s (probably?) a good thing",
+      "url": "https://electrek.co/2026/12/02/congress-passes-energy-permitting-reform-and-its-probably-a-good-thing/",
+      "source": "electrek.co",
+      "paywall": false,
+      "why": "Law passed, cutting red tape for all energy projects."
+    },
+    {
+      "headline": "In Las Vegas, Motional launches fully driverless robotaxi service through Uber",
+      "original": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source": "techcrunch.com",
+      "paywall": false,
+      "why": "Driverless service is live, a concrete technology launch."
+    },
+    {
+      "headline": "FTSE 100 closes at a record high of 10,936",
+      "original": "FTSE 100 hits record high as investors shelter from tech stocks",
+      "url": "https://www.cityam.com/ftse-100-hits-record-high-as-investors-shelter-from-tech-stocks/",
+      "source": "City AM",
+      "paywall": false,
+      "why": "British market record, with specific figures."
+    },
+    {
+      "headline": "Lucid Gravity electric SUV sets record, 623 miles on one charge",
+      "original": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
+      "url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
+      "source": "electrek.co",
+      "paywall": false,
+      "why": "Certified world record with a clear number."
+    },
+    {
+      "headline": "Hays Travel buys Stewart Travel, adding almost 100 staff",
+      "original": "Hays Travel confirms major deal to buy holiday firm adding almost 100 new staff",
+      "url": "https://www.chroniclelive.co.uk/news/north-east-news/hays-travel-confirms-major-deal-34998295",
+      "source": "chroniclelive.co.uk",
+      "paywall": false,
+      "why": "Signed British business deal that adds jobs."
     }
   ]
 }
