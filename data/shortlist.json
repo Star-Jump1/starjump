@@ -1,86 +1,86 @@
 {
-  "created": 1796243462,
-  "created_iso": "2026-12-02T20:31:02.360888+00:00",
+  "created": 1796329949,
+  "created_iso": "2026-12-03T20:32:29.375728+00:00",
   "items": [
     {
-      "headline": "AI tool predicting heart attacks ten years ahead approved for NHS use",
-      "original": "AI heart attack predictor approved for NHS use",
-      "url": "https://www.bbc.co.uk/news/videos/c9y7rv2r37gyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "headline": "UK surgeon completes country's first robotic mastectomy with a phenomenal result",
+      "original": "Pioneering surgeon hails ‘phenomenal result’ after UK’s first robotic mastectomy",
+      "url": "https://www.independent.co.uk/news/uk/home-news/breast-cancer-uk-first-robotic-mastectomy-b3095570.html",
+      "source": "Independent",
       "paywall": false,
-      "why": "British medical breakthrough, already approved, with potential to save thousands of lives."
+      "why": "British medical first, already performed at The London Clinic."
     },
     {
-      "headline": "London-led trial finds malaria drug clears common STIs in 28 days",
-      "original": "Malaria prevention drug can clear common sexually transmitted infections in 28 days",
-      "url": "https://medicalxpress.com/news/2026-12-malaria-drug-common-sexually-transmitted.html",
-      "source": "medicalxpress.com",
+      "headline": "New drug that destroys oestrogen receptors keeps common breast tumours at bay",
+      "original": "A drug to help keep common breast tumours at bay",
+      "url": "https://www.nature.com/articles/d41586-026-03902-6",
+      "source": "nature.com",
       "paywall": false,
-      "why": "Completed trial of 5,436 pregnant women, led by LSHTM, with a clear result."
+      "why": "Cancer treatment result published in Nature."
     },
     {
-      "headline": "In the EU, electric cars outsell petrol cars over a full year",
-      "original": "Fully electric cars just outsold gas cars over a year in an EU first",
-      "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
-      "source": "electrek.co",
-      "paywall": false,
-      "why": "A first, backed by a 12-month sales trend."
-    },
-    {
-      "headline": "In China, Tianwan unit 7 nuclear reactor enters commercial operation",
-      "original": "Seventh unit at Tianwan site commissioned",
-      "url": "https://www.world-nuclear-news.org/articles/seventh-unit-at-tianwan-site-commissioned",
+      "headline": "In China, second San'ao nuclear unit reaches first criticality",
+      "original": "Second San'ao unit achieves first criticality",
+      "url": "https://www.world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality",
       "source": "world-nuclear-news.org",
       "paywall": false,
-      "why": "New reactor built, tested at full power and now running commercially."
+      "why": "Reactor built and started up, with a date and place."
     },
     {
-      "headline": "British Gas launches plug-in solar kits for UK households",
-      "original": "British Gas launches plug-in solar kits for UK households",
-      "url": "https://www.pv-magazine.com/2026/12/02/british-gas-launches-plug-in-solar-kits-for-uk-households/",
-      "source": "pv-magazine.com",
+      "headline": "In California, world's largest wildlife crossing opens after four years of building",
+      "original": "Watch: World's largest wildlife crossing opens in California",
+      "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "paywall": false,
-      "why": "Real product launch following legalisation of plug-in solar in Britain."
+      "why": "Big infrastructure finished and open, with cost and place."
     },
     {
-      "headline": "US Congress passes energy permitting reform to make building easier",
+      "headline": "AJ Bell posts record £382.1m revenue and profit up 18%",
+      "original": "AJ Bell reports record results as US share trading drives customer growth",
+      "url": "https://www.business-live.co.uk/professional-services/aj-bell-reports-record-results-35002626",
+      "source": "business-live.co.uk",
+      "paywall": false,
+      "why": "British firm growing, with concrete record numbers."
+    },
+    {
+      "headline": "Robot assembles a structure in orbit with no astronauts",
+      "original": "A Robot Just Assembled a Structure in Orbit—No Astronauts Required",
+      "url": "https://singularityhub.com/2026/12/03/a-robot-just-assembled-a-structure-in-orbit-no-astronauts-required/",
+      "source": "singularityhub.com",
+      "paywall": false,
+      "why": "A technology first that has already been demonstrated."
+    },
+    {
+      "headline": "Alstom wins £1.7bn order for 149 British-built trains",
+      "original": "149 new British-built trains coming as GBR signs £1.7bn deal with Alstom",
+      "url": "https://www.railadvent.co.uk/2026/12/149-new-british-built-trains-coming-as-gbr-signs-1-7bn-deal-with-alstom.html",
+      "source": "railadvent.co.uk",
+      "paywall": false,
+      "why": "Deal signed for the UK's largest mainline train order."
+    },
+    {
+      "headline": "US Congress passes energy permitting reform to speed up building",
       "original": "Congress passes energy permitting reform and it’s (probably?) a good thing",
       "url": "https://electrek.co/2026/12/02/congress-passes-energy-permitting-reform-and-its-probably-a-good-thing/",
       "source": "electrek.co",
       "paywall": false,
-      "why": "Law passed, cutting red tape for all energy projects."
+      "why": "Red tape cut so more energy projects can be built."
     },
     {
-      "headline": "In Las Vegas, Motional launches fully driverless robotaxi service through Uber",
-      "original": "Motional goes driverless in Las Vegas",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "source": "techcrunch.com",
+      "headline": "In Africa, instant payments nearly triple since 2021 to 71.4bn transactions",
+      "original": "Instant Payments in Africa Nearly Triple Since 2021",
+      "url": "https://humanprogress.org/instant-payments-in-africa-nearly-triple-since-2021/",
+      "source": "humanprogress.org",
       "paywall": false,
-      "why": "Driverless service is live, a concrete technology launch."
+      "why": "Clear trend backed by numbers on payments and value."
     },
     {
-      "headline": "FTSE 100 closes at a record high of 10,936",
-      "original": "FTSE 100 hits record high as investors shelter from tech stocks",
-      "url": "https://www.cityam.com/ftse-100-hits-record-high-as-investors-shelter-from-tech-stocks/",
-      "source": "City AM",
+      "headline": "Willmott Dixon starts building £57m Hatfield university health block",
+      "original": "Willmott Dixon breaks ground on £57m Hatfield health building",
+      "url": "https://www.constructionenquirer.com/2026/12/03/willmott-dixon-breaks-ground-on-57m-hatfield-health-building/",
+      "source": "constructionenquirer.com",
       "paywall": false,
-      "why": "British market record, with specific figures."
-    },
-    {
-      "headline": "Lucid Gravity electric SUV sets record, 623 miles on one charge",
-      "original": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
-      "url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
-      "source": "electrek.co",
-      "paywall": false,
-      "why": "Certified world record with a clear number."
-    },
-    {
-      "headline": "Hays Travel buys Stewart Travel, adding almost 100 staff",
-      "original": "Hays Travel confirms major deal to buy holiday firm adding almost 100 new staff",
-      "url": "https://www.chroniclelive.co.uk/news/north-east-news/hays-travel-confirms-major-deal-34998295",
-      "source": "chroniclelive.co.uk",
-      "paywall": false,
-      "why": "Signed British business deal that adds jobs."
+      "why": "British construction under way, with a named builder and cost."
     }
   ]
 }
