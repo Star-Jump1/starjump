@@ -1,86 +1,86 @@
 {
-  "created": 1796329949,
-  "created_iso": "2026-12-03T20:32:29.375728+00:00",
+  "created": 1796413156,
+  "created_iso": "2026-12-04T19:39:16.125944+00:00",
   "items": [
     {
-      "headline": "UK surgeon completes country's first robotic mastectomy with a phenomenal result",
-      "original": "Pioneering surgeon hails ‘phenomenal result’ after UK’s first robotic mastectomy",
-      "url": "https://www.independent.co.uk/news/uk/home-news/breast-cancer-uk-first-robotic-mastectomy-b3095570.html",
-      "source": "Independent",
+      "headline": "UK trial AI tool finds every confirmed kidney cancer in screening",
+      "original": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
+      "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
+      "source": "cam.ac.uk",
       "paywall": false,
-      "why": "British medical first, already performed at The London Clinic."
+      "why": "British trial result with a clear outcome, from a free source."
     },
     {
-      "headline": "New drug that destroys oestrogen receptors keeps common breast tumours at bay",
-      "original": "A drug to help keep common breast tumours at bay",
-      "url": "https://www.nature.com/articles/d41586-026-03902-6",
-      "source": "nature.com",
+      "headline": "AI scan reading finds lung cancer in 1 in 50 never smokers",
+      "original": "AI-assisted CT screening finds early lung cancers in high-risk never-smokers",
+      "url": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html",
+      "source": "medicalxpress.com",
       "paywall": false,
-      "why": "Cancer treatment result published in Nature."
+      "why": "Concrete screening result with a number, in a high-risk group."
     },
     {
-      "headline": "In China, second San'ao nuclear unit reaches first criticality",
-      "original": "Second San'ao unit achieves first criticality",
-      "url": "https://www.world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality",
-      "source": "world-nuclear-news.org",
+      "headline": "US approves first drug for rare brain lymphoma, a CNS cancer",
+      "original": "STAT+: FDA approves first drug for CNS lymphoma",
+      "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+      "source": "statnews.com",
       "paywall": false,
-      "why": "Reactor built and started up, with a date and place."
+      "why": "First ever approved treatment for an aggressive cancer."
     },
     {
-      "headline": "In California, world's largest wildlife crossing opens after four years of building",
+      "headline": "In China, 400 MWh grid forming flow battery plant connects to grid",
+      "original": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
+      "url": "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/",
+      "source": "pv-magazine.com",
+      "paywall": false,
+      "why": "Large clean energy storage plant now connected and running."
+    },
+    {
+      "headline": "Dolphin sightings off west Scotland hit record, 80 times 2003 level",
+      "original": "Dolphin sightings off west coast of Scotland reach record levels",
+      "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "paywall": false,
+      "why": "British nature trend backed by numbers and a record."
+    },
+    {
+      "headline": "Brighton 336 studio homes scheme by Watkin Jones clears planning",
+      "original": "Watkin Jones wins backing for 336 Brighton co-living studios",
+      "url": "https://www.constructionenquirer.com/2026/12/03/watkin-jones-wins-backing-for-336-brighton-co-living-studios/",
+      "source": "constructionenquirer.com",
+      "paywall": false,
+      "why": "British homes approved, with a named firm and a number."
+    },
+    {
+      "headline": "Indonesia and Canada trade pact enters into force",
+      "original": "Indonesia-Canada Trade Pact Opens Markets",
+      "url": "https://humanprogress.org/indonesia-canada-trade-pact-opens-markets/",
+      "source": "humanprogress.org",
+      "paywall": false,
+      "why": "Free trade deal now in effect, not just a promise."
+    },
+    {
+      "headline": "In California, world's largest wildlife crossing opens after four years of work",
       "original": "Watch: World's largest wildlife crossing opens in California",
       "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "paywall": false,
-      "why": "Big infrastructure finished and open, with cost and place."
+      "why": "Big infrastructure project completed, with a cost and a place."
     },
     {
-      "headline": "AJ Bell posts record £382.1m revenue and profit up 18%",
-      "original": "AJ Bell reports record results as US share trading drives customer growth",
-      "url": "https://www.business-live.co.uk/professional-services/aj-bell-reports-record-results-35002626",
+      "headline": "British Steel buys Scunthorpe bar plant that once employed over 100",
+      "original": "British Steel acquires Liberty Merchant Bar plant in Scunthorpe with reopening hopes",
+      "url": "https://www.business-live.co.uk/manufacturing/british-steel-acquires-liberty-merchant-35008411",
       "source": "business-live.co.uk",
       "paywall": false,
-      "why": "British firm growing, with concrete record numbers."
+      "why": "Deal done to revive a British industrial site."
     },
     {
-      "headline": "Robot assembles a structure in orbit with no astronauts",
-      "original": "A Robot Just Assembled a Structure in Orbit—No Astronauts Required",
-      "url": "https://singularityhub.com/2026/12/03/a-robot-just-assembled-a-structure-in-orbit-no-astronauts-required/",
-      "source": "singularityhub.com",
+      "headline": "City of London approves plan for new skyscrapers and 2m sq ft offices",
+      "original": "City of London set for skyscraper boom as City Plan 2040 approved",
+      "url": "https://www.business-live.co.uk/commercial-property/city-london-set-skyscraper-boom-35008154",
+      "source": "business-live.co.uk",
       "paywall": false,
-      "why": "A technology first that has already been demonstrated."
-    },
-    {
-      "headline": "Alstom wins £1.7bn order for 149 British-built trains",
-      "original": "149 new British-built trains coming as GBR signs £1.7bn deal with Alstom",
-      "url": "https://www.railadvent.co.uk/2026/12/149-new-british-built-trains-coming-as-gbr-signs-1-7bn-deal-with-alstom.html",
-      "source": "railadvent.co.uk",
-      "paywall": false,
-      "why": "Deal signed for the UK's largest mainline train order."
-    },
-    {
-      "headline": "US Congress passes energy permitting reform to speed up building",
-      "original": "Congress passes energy permitting reform and it’s (probably?) a good thing",
-      "url": "https://electrek.co/2026/12/02/congress-passes-energy-permitting-reform-and-its-probably-a-good-thing/",
-      "source": "electrek.co",
-      "paywall": false,
-      "why": "Red tape cut so more energy projects can be built."
-    },
-    {
-      "headline": "In Africa, instant payments nearly triple since 2021 to 71.4bn transactions",
-      "original": "Instant Payments in Africa Nearly Triple Since 2021",
-      "url": "https://humanprogress.org/instant-payments-in-africa-nearly-triple-since-2021/",
-      "source": "humanprogress.org",
-      "paywall": false,
-      "why": "Clear trend backed by numbers on payments and value."
-    },
-    {
-      "headline": "Willmott Dixon starts building £57m Hatfield university health block",
-      "original": "Willmott Dixon breaks ground on £57m Hatfield health building",
-      "url": "https://www.constructionenquirer.com/2026/12/03/willmott-dixon-breaks-ground-on-57m-hatfield-health-building/",
-      "source": "constructionenquirer.com",
-      "paywall": false,
-      "why": "British construction under way, with a named builder and cost."
+      "why": "British building boom approved, with a concrete floorspace figure."
     }
   ]
 }
