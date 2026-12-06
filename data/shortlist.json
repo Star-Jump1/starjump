@@ -1,86 +1,70 @@
 {
-  "created": 1796498770,
-  "created_iso": "2026-12-05T19:26:10.505377+00:00",
+  "created": 1796585183,
+  "created_iso": "2026-12-06T19:26:23.213495+00:00",
   "items": [
     {
-      "headline": "England first to offer routine genomic blood test for cancer to 4,000 patients a year",
-      "original": "NHS blood test change on table for thousands of patients in England",
-      "url": "https://www.birminghammail.co.uk/news/midlands-news/nhs-blood-test-change-table-34984160",
-      "source": "birminghammail.co.uk",
+      "headline": "England's Lionesses reach the World Cup, beating Ukraine 7-0 on aggregate",
+      "original": "England's Lionesses reach Women's World Cup - but Scotland and Wales miss out",
+      "url": "https://news.sky.com/story/englands-lionesses-reach-womens-world-cup-but-scotland-and-wales-miss-out-13620526",
+      "source": "Sky News",
       "paywall": false,
-      "why": "British, NHS rollout of pioneering cancer test, like a recent pick"
+      "why": "British sporting win, already achieved, with a clear score"
     },
     {
-      "headline": "Gaia releases map of 2 billion stars and record dormant black holes",
-      "original": "Gaia unveils 2-billion-star map of our galaxy and beyond",
-      "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
-      "source": "phys.org",
+      "headline": "In Europe, electric cars hit a record 32% share, with 358,000 registered",
+      "original": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
+      "url": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/",
+      "source": "cleantechnica.com",
       "paywall": false,
-      "why": "Concrete science result with big numbers"
+      "why": "Record clean transport figures, up 53% on last year"
     },
     {
-      "headline": "Embraer wins first approval for fully autonomous takeoff on a commercial airliner",
-      "original": "World's first commercial airliner cleared for fully autonomous takeoff",
-      "url": "https://newatlas.com/aircraft/embraer-auto-takeoff-system-eats-commerical-certification/",
-      "source": "newatlas.com",
-      "paywall": false,
-      "why": "Technology firsts, certified and done"
-    },
-    {
-      "headline": "In New South Wales, lung cancer survival has nearly doubled in 25 years",
-      "original": "Lung cancer survival in NSW has nearly doubled in the last 25 years. Here's what's changed",
-      "url": "https://medicalxpress.com/news/2026-12-lung-cancer-survival-nsw-years.html",
-      "source": "medicalxpress.com",
-      "paywall": false,
-      "why": "Disease outcomes improving, backed by a long-term study"
-    },
-    {
-      "headline": "In Las Vegas, driverless Motional taxis now carry Uber passengers",
+      "headline": "In Las Vegas, driverless Motional robotaxis now carry Uber passengers",
       "original": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
       "url": "https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/",
       "source": "cleantechnica.com",
       "paywall": false,
-      "why": "Working technology launched to the public"
+      "why": "Technology launched and working, with a named place and partners"
     },
     {
-      "headline": "TSMC starts building its fifth chip plant in Arizona",
-      "original": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "source": "theverge.com",
+      "headline": "Two British men freed from Dubai prison after 18 years",
+      "original": "Two British men freed after 18 years in Dubai prison",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "paywall": false,
-      "why": "Construction started on major private investment"
+      "why": "A concrete win for liberty and the rule of law"
     },
     {
-      "headline": "Roche wins US approval for Gazyva against the most common form of lupus",
-      "original": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
-      "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
-      "source": "statnews.com",
+      "headline": "Paris team maps blood flow through a whole human kidney in 3D",
+      "original": "Scientists Capture a Remarkable New View Inside the Human Kidney",
+      "url": "https://scitechdaily.com/scientists-capture-a-remarkable-new-view-inside-the-human-kidney/",
+      "source": "scitechdaily.com",
       "paywall": false,
-      "why": "New treatment approved for patients"
+      "why": "A medical first that could catch kidney damage earlier"
     },
     {
-      "headline": "Newcastle approves 58 new flats at Jesmond Three Sixty development",
-      "original": "Major nine-storey block of flats in Newcastle approved despite concerns for nearby church",
-      "url": "https://www.chroniclelive.co.uk/news/north-east-news/major-nine-storey-block-flats-35013009",
-      "source": "chroniclelive.co.uk",
-      "paywall": false,
-      "why": "British homes approved"
-    },
-    {
-      "headline": "In Colorado, the state's largest solar farm sends power to the grid",
-      "original": "Colorado’s largest solar farm is now online",
-      "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
+      "headline": "In California, Port of Oakland opens electric truck depot and orders 300 Tesla Semis",
+      "original": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
+      "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
       "source": "electrek.co",
       "paywall": false,
-      "why": "335 MW of clean power now online"
+      "why": "Infrastructure built and a firm order placed"
     },
     {
-      "headline": "South Shields college campus fully enclosed as construction hits major milestone",
-      "original": "South Shields town centre development hits 'major milestone' with college set to relocate",
-      "url": "https://www.chroniclelive.co.uk/news/north-east-news/south-shields-town-centre-development-35004920",
-      "source": "chroniclelive.co.uk",
+      "headline": "DS Smith returns to the London Stock Exchange after two years away",
+      "original": "DS Smith return hands London Stock Exchange a rare boost",
+      "url": "https://www.cityam.com/ds-smith-return-hands-london-stock-exchange-a-rare-boost/",
+      "source": "City AM",
       "paywall": false,
-      "why": "British building project progressing, with a named place"
+      "why": "Large firm relisting in London, a rare boost for the market"
+    },
+    {
+      "headline": "Insta360 launches the world's first autofocus action camera in China",
+      "original": "Insta360 drops the world's first autofocus action cam",
+      "url": "https://newatlas.com/photography/insta360-acepro3-action-camera-autofocus-variable-aperture/",
+      "source": "newatlas.com",
+      "paywall": false,
+      "why": "Technology first, launched with concrete new features"
     }
   ]
 }
