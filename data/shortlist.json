@@ -1,86 +1,86 @@
 {
-  "created": 1796673376,
-  "created_iso": "2026-12-07T19:56:16.493201+00:00",
+  "created": 1796758256,
+  "created_iso": "2026-12-08T19:30:56.327507+00:00",
   "items": [
     {
-      "headline": "Lilly's retatrutide beats Zepbound for weight loss in head-to-head phase 3 trial",
-      "original": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
-      "url": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head",
+      "headline": "Retatrutide beats tirzepatide in trial, with up to 29% weight loss",
+      "original": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+      "source": "arstechnica.com",
+      "paywall": false,
+      "why": "Head-to-head trial result: the most powerful obesity drug yet."
+    },
+    {
+      "headline": "JCB wins record £132m order for 2,000 machines from Morris Leslie",
+      "original": "JCB record as Morris Leslie orders 2,000 machines",
+      "url": "https://www.constructionenquirer.com/2026/12/08/jcb-record-as-morris-leslie-orders-2000-machines/",
+      "source": "constructionenquirer.com",
+      "paywall": false,
+      "why": "Signed deal, a UK record, with a firm figure and named firms."
+    },
+    {
+      "headline": "US solar capacity tops 300 GW, and Texas overtakes California",
+      "original": "US solar just hit 300 GW. It could double in five years.",
+      "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/",
+      "source": "electrek.co",
+      "paywall": false,
+      "why": "Concrete clean energy milestone with numbers."
+    },
+    {
+      "headline": "UK opens 12 new stations in 2026, the most in a decade",
+      "original": "More new railway stations opened this year than seen in over a decade",
+      "url": "https://www.railadvent.co.uk/2026/12/12-new-stations-in-12-months-2026-delivers-decade-high-for-new-openings.html",
+      "source": "railadvent.co.uk",
+      "paywall": false,
+      "why": "Rail built and opened, with a decade-high count."
+    },
+    {
+      "headline": "In Australia, fire management cuts late dry season blazes by two thirds",
+      "original": "Study finds massive reduction in late-dry-season fire across carbon projects in Australia",
+      "url": "https://phys.org/news/2026-12-massive-reduction-late-dry-season.html",
+      "source": "phys.org",
+      "paywall": false,
+      "why": "Measured climate result across 17 million hectares."
+    },
+    {
+      "headline": "Universal's Bedfordshire theme park approved, with £450m investment",
+      "original": "UK’s new Universal theme park approved for £450 million investment",
+      "url": "https://www.independent.co.uk/news/uk/home-news/universal-studios-uk-resort-theme-park-funding-b3098505.html",
+      "source": "Independent",
+      "paywall": false,
+      "why": "Large private investment approved, building a major British attraction."
+    },
+    {
+      "headline": "US firm Denali's Sanfilippo drug hits main goal in pivotal trial",
+      "original": "Denali's enzyme replacement therapy scales pivotal Sanfilippo test to climb closer to FDA filing",
+      "url": "https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing",
       "source": "fiercebiotech.com",
       "paywall": false,
-      "why": "Concrete phase 3 trial result for a major obesity drug, free to read"
+      "why": "Pivotal trial hit its primary endpoint for a rare disease."
     },
     {
-      "headline": "Chinese probe collects samples from asteroid Kamo'oalewa, a first for China",
-      "original": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
-      "url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
-      "source": "space.com",
-      "paywall": false,
-      "why": "Completed space first, with a named target"
-    },
-    {
-      "headline": "Nigeria declared free of Ebola after 42-day monitoring period",
-      "original": "Nigeria declared free of Ebola after 42-day monitoring period",
-      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+      "headline": "Nasa's Roman telescope publishes first images of the Universe",
+      "original": "Nasa publishes first images of the Universe from new space telescope",
+      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "paywall": false,
-      "why": "Disease outbreak ended, confirmed by a clear monitoring period"
+      "why": "Launch result: first images from a new space telescope."
     },
     {
-      "headline": "In Brazil, battery storage auctions secure 3 GW at 67% below gas prices",
-      "original": "Brazil’s storage auctions secure 3 GW of capacity, confirm competitiveness of local content",
-      "url": "https://www.pv-magazine.com/2026/12/07/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitiveness-of-local-content/",
-      "source": "pv-magazine.com",
-      "paywall": false,
-      "why": "Cheaper clean power, with numbers, already contracted"
-    },
-    {
-      "headline": "Hither Green station step-free access opens nine months ahead of schedule",
+      "headline": "Hither Green step-free access opens nine months ahead of schedule",
       "original": "London station upgrade completed 9 months ahead of schedule",
       "url": "https://www.railadvent.co.uk/2026/12/hither-green-becomes-fully-accessible-nine-months-ahead-of-schedule.html",
       "source": "railadvent.co.uk",
       "paywall": false,
-      "why": "British rail upgrade built early, concrete place and time"
+      "why": "London station upgrade finished early, with a clear number."
     },
     {
-      "headline": "Devon's Hemerdon mine ships its first tungsten concentrate",
-      "original": "Hemerdon mine makes first shipment as Tungsten West posts £46.5m loss",
-      "url": "https://www.business-live.co.uk/economic-development/hemerdon-mine-makes-first-shipment-35023651",
-      "source": "business-live.co.uk",
+      "headline": "Chinese firm BYD's flash charging takes frozen EVs to 97% in 12 minutes",
+      "original": "BYD proves its Flash Charging tech is a game-changer, even with a frozen EV at -22°F [Video]",
+      "url": "https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video/",
+      "source": "electrek.co",
       "paywall": false,
-      "why": "British mine now producing, a real result"
-    },
-    {
-      "headline": "UK signs trade deal with Switzerland, easing visa-free work trips for services staff",
-      "original": "Andy Burnham signs UK-Switzerland free trade deal in boost for business travel",
-      "url": "https://www.business-live.co.uk/professional-services/andy-burnham-signs-uk-switzerland-35021327",
-      "source": "business-live.co.uk",
-      "paywall": false,
-      "why": "Trade deal signed with concrete terms"
-    },
-    {
-      "headline": "Packaging giant DS Smith returns to the London Stock Exchange's main market",
-      "original": "‘We come back as a new company’: DS Smith brushes off investor concerns as it returns to London",
-      "url": "https://www.cityam.com/ds-smith-london-stock-exchange-listing-tim-nicholls/",
-      "source": "City AM",
-      "paywall": false,
-      "why": "Firm listing in London, already happened"
-    },
-    {
-      "headline": "Otters return to Welsh rivers after 50 years",
-      "original": "Otters make 'remarkable' return to rivers after 50 years",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "paywall": false,
-      "why": "Clear recovery trend in Wales, free BBC source"
-    },
-    {
-      "headline": "Lucid electric SUV sets Guinness record, driving 623 miles on one charge",
-      "original": "Electric SUV smashes Guinness World Record for longest journey",
-      "url": "https://newatlas.com/automotive/lucid-gravity-guinness-record-distance-single-charge/",
-      "source": "newatlas.com",
-      "paywall": false,
-      "why": "Verified record, concrete figure, technology that works"
+      "why": "Working technology tested at -22F with concrete charging times."
     }
   ]
 }
