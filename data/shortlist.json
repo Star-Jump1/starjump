@@ -1,86 +1,86 @@
 {
-  "created": 1796758256,
-  "created_iso": "2026-12-08T19:30:56.327507+00:00",
+  "created": 1796844840,
+  "created_iso": "2026-12-09T19:34:00.826436+00:00",
   "items": [
     {
-      "headline": "Retatrutide beats tirzepatide in trial, with up to 29% weight loss",
-      "original": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
-      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-      "source": "arstechnica.com",
+      "headline": "Transcontinental robotic surgery trial proves safe and repeatable in US regulated study",
+      "original": "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial",
+      "url": "https://www.nature.com/articles/s41586-026-11441-3",
+      "source": "nature.com",
       "paywall": false,
-      "why": "Head-to-head trial result: the most powerful obesity drug yet."
+      "why": "Concrete clinical trial result showing remote surgery works safely."
     },
     {
-      "headline": "JCB wins record £132m order for 2,000 machines from Morris Leslie",
-      "original": "JCB record as Morris Leslie orders 2,000 machines",
-      "url": "https://www.constructionenquirer.com/2026/12/08/jcb-record-as-morris-leslie-orders-2000-machines/",
+      "headline": "NatWest completes record £8.5bn pension deal with Rothesay, the UK's largest",
+      "original": "Natwest offloads £8.5bn in pension responsibilities to Rothesay",
+      "url": "https://www.cityam.com/natwest-offloads-8-5bn-in-pension-responsibilities-to-rothesay/",
+      "source": "City AM",
+      "paywall": false,
+      "why": "Signed British deal setting a record, with a clear figure."
+    },
+    {
+      "headline": "British firm Multiverse posts first two profitable quarters after a decade of losses",
+      "original": "Euan Blair’s Multiverse hits first profit milestone after decade of losses",
+      "url": "https://www.cityam.com/euan-blairs-multiverse-hits-first-profit-milestone-after-decade-of-losses/",
+      "source": "City AM",
+      "paywall": false,
+      "why": "British firm achieved a real financial turnaround."
+    },
+    {
+      "headline": "London synthetic fuels firm Rivan Industries raises $100m to scale production",
+      "original": "Rivan Industries raises $100m Series B to scale synthetic gas production",
+      "url": "https://www.uktech.news/climate-tech/rivan-industries-raises-100m-series-b-to-scale-synthetic-gas-production-20261209",
+      "source": "uktech.news",
+      "paywall": false,
+      "why": "Private investment in a British energy firm, already raised."
+    },
+    {
+      "headline": "£1bn Australian tech firm Advanced Navigation opens European base in Newcastle",
+      "original": "£1 billion Australian technology company opens new European base in Newcastle",
+      "url": "https://www.chroniclelive.co.uk/news/north-east-news/1-billion-australian-technology-company-35032377",
+      "source": "chroniclelive.co.uk",
+      "paywall": false,
+      "why": "New British site opened, with private investment and jobs."
+    },
+    {
+      "headline": "US solar capacity passes 300 GW, with solar and storage 76% of additions",
+      "original": "REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar & Storage Drive 76% of 2026 Grid Capacity Additions",
+      "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
+      "source": "cleantechnica.com",
+      "paywall": false,
+      "why": "Clear energy milestone backed by numbers."
+    },
+    {
+      "headline": "Work starts on £20m ice arena at TraffordCity for 5,000 people",
+      "original": "ACS breaks ground for £20m TraffordCity ice arena",
+      "url": "https://www.constructionenquirer.com/2026/12/09/acs-breaks-ground-for-20m-traffordcity-ice-arena/",
       "source": "constructionenquirer.com",
       "paywall": false,
-      "why": "Signed deal, a UK record, with a firm figure and named firms."
+      "why": "British construction has started, with figures."
     },
     {
-      "headline": "US solar capacity tops 300 GW, and Texas overtakes California",
-      "original": "US solar just hit 300 GW. It could double in five years.",
-      "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/",
+      "headline": "Rapid DNA testing finds the cause of seizures in 45% of babies with epilepsy",
+      "original": "Genetic testing can provide fast answers for babies with epilepsy",
+      "url": "https://medicalxpress.com/news/2026-12-genetic-fast-babies-epilepsy.html",
+      "source": "medicalxpress.com",
+      "paywall": false,
+      "why": "Medical result with a concrete number."
+    },
+    {
+      "headline": "Tesla installs 372 Megapacks for 1.4 GWh Dutch grid battery in Vlissingen",
+      "original": "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
+      "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
       "source": "electrek.co",
       "paywall": false,
-      "why": "Concrete clean energy milestone with numbers."
+      "why": "Large battery build under way, with named site and numbers."
     },
     {
-      "headline": "UK opens 12 new stations in 2026, the most in a decade",
-      "original": "More new railway stations opened this year than seen in over a decade",
-      "url": "https://www.railadvent.co.uk/2026/12/12-new-stations-in-12-months-2026-delivers-decade-high-for-new-openings.html",
-      "source": "railadvent.co.uk",
+      "headline": "Record set for smallest LEDs self-assembled into an electronic display",
+      "original": "Breakthrough in self-assembly process could usher in next-generation displays",
+      "url": "https://www.nature.com/articles/d41586-026-03688-7",
+      "source": "nature.com",
       "paywall": false,
-      "why": "Rail built and opened, with a decade-high count."
-    },
-    {
-      "headline": "In Australia, fire management cuts late dry season blazes by two thirds",
-      "original": "Study finds massive reduction in late-dry-season fire across carbon projects in Australia",
-      "url": "https://phys.org/news/2026-12-massive-reduction-late-dry-season.html",
-      "source": "phys.org",
-      "paywall": false,
-      "why": "Measured climate result across 17 million hectares."
-    },
-    {
-      "headline": "Universal's Bedfordshire theme park approved, with £450m investment",
-      "original": "UK’s new Universal theme park approved for £450 million investment",
-      "url": "https://www.independent.co.uk/news/uk/home-news/universal-studios-uk-resort-theme-park-funding-b3098505.html",
-      "source": "Independent",
-      "paywall": false,
-      "why": "Large private investment approved, building a major British attraction."
-    },
-    {
-      "headline": "US firm Denali's Sanfilippo drug hits main goal in pivotal trial",
-      "original": "Denali's enzyme replacement therapy scales pivotal Sanfilippo test to climb closer to FDA filing",
-      "url": "https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing",
-      "source": "fiercebiotech.com",
-      "paywall": false,
-      "why": "Pivotal trial hit its primary endpoint for a rare disease."
-    },
-    {
-      "headline": "Nasa's Roman telescope publishes first images of the Universe",
-      "original": "Nasa publishes first images of the Universe from new space telescope",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "paywall": false,
-      "why": "Launch result: first images from a new space telescope."
-    },
-    {
-      "headline": "Hither Green step-free access opens nine months ahead of schedule",
-      "original": "London station upgrade completed 9 months ahead of schedule",
-      "url": "https://www.railadvent.co.uk/2026/12/hither-green-becomes-fully-accessible-nine-months-ahead-of-schedule.html",
-      "source": "railadvent.co.uk",
-      "paywall": false,
-      "why": "London station upgrade finished early, with a clear number."
-    },
-    {
-      "headline": "Chinese firm BYD's flash charging takes frozen EVs to 97% in 12 minutes",
-      "original": "BYD proves its Flash Charging tech is a game-changer, even with a frozen EV at -22°F [Video]",
-      "url": "https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video/",
-      "source": "electrek.co",
-      "paywall": false,
-      "why": "Working technology tested at -22F with concrete charging times."
+      "why": "Record-breaking technology result with a clear route to use."
     }
   ]
 }
