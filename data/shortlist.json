@@ -1,22 +1,54 @@
 {
-  "created": 1796932706,
-  "created_iso": "2026-12-10T19:58:26.568712+00:00",
+  "created": 1797018959,
+  "created_iso": "2026-12-11T19:55:59.434784+00:00",
   "items": [
     {
-      "headline": "UK life expectancy hits record high of 83 for women, 79 for men",
-      "original": "UK life expectancy at highest-ever level but north-south divide widens",
-      "url": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "headline": "Lilly's retatrutide beats Zepbound for weight loss in late-stage head-to-head trial",
+      "original": "Retatrutide Beats Zepbound in Obesity Trial",
+      "url": "https://humanprogress.org/retatrutide-beats-zepbound-in-obesity-trial/",
+      "source": "humanprogress.org",
       "paywall": false,
-      "why": "Concrete record with numbers, though the regional gap persists."
+      "why": "Phase 3 trial result showing a better obesity drug"
     },
     {
-      "headline": "Simeon Barclay's M62 poem is first performance artwork to win Turner Prize",
-      "original": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "headline": "Stroke pill edaravone leaves nearly two thirds of patients with little disability",
+      "original": "A simple pill could dramatically improve recovery after a stroke",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+      "source": "sciencedaily.com",
       "paywall": false,
-      "why": "British cultural win, already happened, named person and place."
+      "why": "Large clinical trial with a clear recovery result"
+    },
+    {
+      "headline": "Exercise cuts time spent in irregular heart rhythm by 45%, trial finds",
+      "original": "Exercise Cuts Time Spent in an Irregular Heart Rhythm by 45%",
+      "url": "https://scitechdaily.com/exercise-cuts-time-spent-in-an-irregular-heart-rhythm-by-45/",
+      "source": "scitechdaily.com",
+      "paywall": false,
+      "why": "Yearlong trial result with a concrete number"
+    },
+    {
+      "headline": "Waymo's driverless cars have fewer insurance claims than humans over 220 million miles",
+      "original": "Over 220 Million Miles Later: New Swiss Re Study Shows Waymo’s Safety Advantage Sharpened at Commercial Scale",
+      "url": "https://cleantechnica.com/2026/12/10/over-220-million-miles-later-new-swiss-re-study-shows-waymos-safety-advantage-sharpened-at-commercial-scale/",
+      "source": "cleantechnica.com",
+      "paywall": false,
+      "why": "Independent insurer study with a large dataset"
+    },
+    {
+      "headline": "Northern has its busiest week ever, with almost 2.3 million journeys",
+      "original": "Northern’s growing demand for rail travel has broken a customer journey record",
+      "url": "https://www.railadvent.co.uk/2026/12/northern-celebrates-record-breaking-week-as-growing-customer-confidence-drives-demand-for-rail-travel.html",
+      "source": "railadvent.co.uk",
+      "paywall": false,
+      "why": "British record with a number"
+    },
+    {
+      "headline": "In France, EDF approves final investment for six new EPR2 nuclear reactors",
+      "original": "EDF takes EPR2 programme final investment decision",
+      "url": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
+      "source": "world-nuclear-news.org",
+      "paywall": false,
+      "why": "Nuclear build decision taken, with sites named"
     },
     {
       "headline": "UK signs free trade deal with Switzerland to widen services trade",
@@ -24,63 +56,31 @@
       "url": "https://humanprogress.org/uk-and-switzerland-sign-deal-to-expand-uk-services-trade/",
       "source": "humanprogress.org",
       "paywall": false,
-      "why": "Trade deal signed, boosting British services firms."
+      "why": "Trade deal signed, opening Swiss markets to British firms"
     },
     {
-      "headline": "Small trial lifts survival in rare HER2 breast cancer complication to three years",
-      "original": "From Four Months to Three Years: New Breast Cancer Trial Reports Remarkable Survival",
-      "url": "https://scitechdaily.com/from-four-months-to-three-years-new-breast-cancer-trial-reports-remarkable-survival/",
-      "source": "scitechdaily.com",
+      "headline": "New platform opens at Salford station, improving rail services in Greater Manchester",
+      "original": "Salford Central has opened a new platform, and there's a hidden gem inside",
+      "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/salford-central-opened-new-platform-35042874",
+      "source": "manchestereveningnews.co.uk",
       "paywall": false,
-      "why": "Trial result with numbers: three years against four months historically."
+      "why": "British rail infrastructure completed and open"
     },
     {
-      "headline": "AI token costs on OpenRouter fall 84% in under a year",
+      "headline": "Average cost of AI tokens on OpenRouter falls 84% in under a year",
       "original": "Average AI Token Costs on OpenRouter Fell Sharply",
       "url": "https://humanprogress.org/average-ai-token-costs-on-openrouter-fell-sharply/",
       "source": "humanprogress.org",
       "paywall": false,
-      "why": "Technology getting much cheaper, with concrete figures."
+      "why": "Technology getting much cheaper, backed by numbers"
     },
     {
-      "headline": "In Mumbai, first electric hydrofoil ferry launches",
-      "original": "Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes",
-      "url": "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/",
-      "source": "electrek.co",
+      "headline": "Balfour Beatty wins £400m deal to build two Scottish grid substations",
+      "original": "Balfour Beatty awarded £400M SSEN Transmission contract to deliver two substations",
+      "url": "https://www.newcivilengineer.com/latest/balfour-beatty-awarded-400m-ssen-transmission-contract-to-deliver-two-substations-11-12-2026/",
+      "source": "newcivilengineer.com",
       "paywall": false,
-      "why": "Technology launched in a real city, cleaner and faster transport."
-    },
-    {
-      "headline": "Otters now found at 93% of surveyed sites across Wales",
-      "original": "Otters Are Now Widespread Across Wales, Survey Finds",
-      "url": "https://humanprogress.org/otters-are-now-widespread-across-wales-survey-finds/",
-      "source": "humanprogress.org",
-      "paywall": false,
-      "why": "British nature recovery with a number, after 50 years of monitoring."
-    },
-    {
-      "headline": "In Dubai, solar and battery project secures 2.5 cents per kWh tariff",
-      "original": "Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project",
-      "url": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/",
-      "source": "pv-magazine.com",
-      "paywall": false,
-      "why": "Cheap clean power, deal secured, with a concrete price."
-    },
-    {
-      "headline": "London synthetic fuels firm Rivan Industries raises $100m to scale production",
-      "original": "Rivan Industries raises $100m Series B to scale synthetic gas production",
-      "url": "https://www.uktech.news/climate-tech/rivan-industries-raises-100m-series-b-to-scale-synthetic-gas-production-20261209",
-      "source": "uktech.news",
-      "paywall": false,
-      "why": "British private investment, round closed, named firm and sum."
-    },
-    {
-      "headline": "In China, annual vehicle exports top 10 million for the first time",
-      "original": "China's annual vehicle exports top 10 million for first time: Industry group",
-      "url": "https://techxplore.com/news/2026-12-china-annual-vehicle-exports-million.html",
-      "source": "techxplore.com",
-      "paywall": false,
-      "why": "Record export milestone with a clear number."
+      "why": "Contract awarded with works starting now, in Scotland"
     }
   ]
 }
