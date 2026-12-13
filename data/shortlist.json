@@ -1,86 +1,86 @@
 {
-  "created": 1797018959,
-  "created_iso": "2026-12-11T19:55:59.434784+00:00",
+  "created": 1797147612,
+  "created_iso": "2026-12-13T07:40:12.528431+00:00",
   "items": [
     {
-      "headline": "Lilly's retatrutide beats Zepbound for weight loss in late-stage head-to-head trial",
-      "original": "Retatrutide Beats Zepbound in Obesity Trial",
-      "url": "https://humanprogress.org/retatrutide-beats-zepbound-in-obesity-trial/",
-      "source": "humanprogress.org",
+      "headline": "US firm's CRISPR therapy ends severe sickle cell pain in key study",
+      "original": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+      "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+      "source": "statnews.com",
       "paywall": false,
-      "why": "Phase 3 trial result showing a better obesity drug"
+      "why": "Strong trial result for a gene therapy, though the source is paywalled."
     },
     {
-      "headline": "Stroke pill edaravone leaves nearly two thirds of patients with little disability",
-      "original": "A simple pill could dramatically improve recovery after a stroke",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
-      "source": "sciencedaily.com",
+      "headline": "Drug pair without chemotherapy beats chemotherapy for mantle cell lymphoma in trial",
+      "original": "Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma",
+      "url": "https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html",
+      "source": "medicalxpress.com",
       "paywall": false,
-      "why": "Large clinical trial with a clear recovery result"
+      "why": "Phase 3 trial met its primary endpoint with a clear benefit."
     },
     {
-      "headline": "Exercise cuts time spent in irregular heart rhythm by 45%, trial finds",
-      "original": "Exercise Cuts Time Spent in an Irregular Heart Rhythm by 45%",
-      "url": "https://scitechdaily.com/exercise-cuts-time-spent-in-an-irregular-heart-rhythm-by-45/",
-      "source": "scitechdaily.com",
+      "headline": "In US trial, short immunotherapy clears detectable myeloma in 92% of patients",
+      "original": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
+      "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+      "source": "medicalxpress.com",
       "paywall": false,
-      "why": "Yearlong trial result with a concrete number"
+      "why": "Concrete phase 2 trial result with a striking number."
     },
     {
-      "headline": "Waymo's driverless cars have fewer insurance claims than humans over 220 million miles",
-      "original": "Over 220 Million Miles Later: New Swiss Re Study Shows Waymo’s Safety Advantage Sharpened at Commercial Scale",
-      "url": "https://cleantechnica.com/2026/12/10/over-220-million-miles-later-new-swiss-re-study-shows-waymos-safety-advantage-sharpened-at-commercial-scale/",
+      "headline": "In New York, Sunrise Wind offshore farm generates its first electricity",
+      "original": "Sunrise Wind Powers On!",
+      "url": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/",
       "source": "cleantechnica.com",
       "paywall": false,
-      "why": "Independent insurer study with a large dataset"
+      "why": "Large clean energy project now producing power."
     },
     {
-      "headline": "Northern has its busiest week ever, with almost 2.3 million journeys",
-      "original": "Northern’s growing demand for rail travel has broken a customer journey record",
-      "url": "https://www.railadvent.co.uk/2026/12/northern-celebrates-record-breaking-week-as-growing-customer-confidence-drives-demand-for-rail-travel.html",
+      "headline": "Hampshire firm creates fix to make Class 150 trains more reliable",
+      "original": "Hampshire firm solves Class 150/2 issues",
+      "url": "https://www.railadvent.co.uk/2026/12/hampshire-firm-solves-class-150-2-issues.html",
       "source": "railadvent.co.uk",
       "paywall": false,
-      "why": "British record with a number"
+      "why": "British engineering firm solving a real rail reliability problem."
     },
     {
-      "headline": "In France, EDF approves final investment for six new EPR2 nuclear reactors",
-      "original": "EDF takes EPR2 programme final investment decision",
-      "url": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
-      "source": "world-nuclear-news.org",
+      "headline": "Windrose electric lorry drives 206,760 miles in a year",
+      "original": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
+      "url": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/",
+      "source": "electrek.co",
       "paywall": false,
-      "why": "Nuclear build decision taken, with sites named"
+      "why": "Electric heavy transport proven with a concrete mileage figure."
     },
     {
-      "headline": "UK signs free trade deal with Switzerland to widen services trade",
-      "original": "UK and Switzerland Sign Deal to Expand UK Services Trade",
-      "url": "https://humanprogress.org/uk-and-switzerland-sign-deal-to-expand-uk-services-trade/",
-      "source": "humanprogress.org",
+      "headline": "In San Francisco, Zoox robotaxis expand across nearly the whole city",
+      "original": "Zoox Is Expanding Its Service in San Francisco",
+      "url": "https://cleantechnica.com/2026/12/11/zoox-is-expanding-its-service-in-san-francisco/",
+      "source": "cleantechnica.com",
       "paywall": false,
-      "why": "Trade deal signed, opening Swiss markets to British firms"
+      "why": "Driverless ride service has launched and widened."
     },
     {
-      "headline": "New platform opens at Salford station, improving rail services in Greater Manchester",
-      "original": "Salford Central has opened a new platform, and there's a hidden gem inside",
-      "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/salford-central-opened-new-platform-35042874",
-      "source": "manchestereveningnews.co.uk",
+      "headline": "NASA's Roman telescope captures galactic collision aftermath in nine hours",
+      "original": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "source": "sciencedaily.com",
       "paywall": false,
-      "why": "British rail infrastructure completed and open"
+      "why": "New space telescope delivers a striking first result."
     },
     {
-      "headline": "Average cost of AI tokens on OpenRouter falls 84% in under a year",
-      "original": "Average AI Token Costs on OpenRouter Fell Sharply",
-      "url": "https://humanprogress.org/average-ai-token-costs-on-openrouter-fell-sharply/",
-      "source": "humanprogress.org",
+      "headline": "Chinese EV brand Zeekr passes one million deliveries",
+      "original": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+      "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+      "source": "electrek.co",
       "paywall": false,
-      "why": "Technology getting much cheaper, backed by numbers"
+      "why": "Concrete sales milestone with sales up over 80%."
     },
     {
-      "headline": "Balfour Beatty wins £400m deal to build two Scottish grid substations",
-      "original": "Balfour Beatty awarded £400M SSEN Transmission contract to deliver two substations",
-      "url": "https://www.newcivilengineer.com/latest/balfour-beatty-awarded-400m-ssen-transmission-contract-to-deliver-two-substations-11-12-2026/",
-      "source": "newcivilengineer.com",
+      "headline": "Tiny Welsh community saves its shop and Post Office",
+      "original": "Tiny Welsh community fought to save their shop and Post Office - then built this",
+      "url": "https://www.walesonline.co.uk/news/wales-news/tiny-welsh-community-fought-save-35042455",
+      "source": "walesonline.co.uk",
       "paywall": false,
-      "why": "Contract awarded with works starting now, in Scotland"
+      "why": "British human-interest story of locals building something lasting."
     }
   ]
 }
