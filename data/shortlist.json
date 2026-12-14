@@ -1,86 +1,86 @@
 {
-  "created": 1797147612,
-  "created_iso": "2026-12-13T07:40:12.528431+00:00",
+  "created": 1797235617,
+  "created_iso": "2026-12-14T08:06:57.650266+00:00",
   "items": [
     {
-      "headline": "US firm's CRISPR therapy ends severe sickle cell pain in key study",
-      "original": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
-      "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
-      "source": "statnews.com",
+      "headline": "Canada and India agree trade deal cutting or ending most tariffs",
+      "original": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "paywall": false,
-      "why": "Strong trial result for a gene therapy, though the source is paywalled."
+      "why": "Trade deal concluded, lowering tariffs between two large economies."
     },
     {
-      "headline": "Drug pair without chemotherapy beats chemotherapy for mantle cell lymphoma in trial",
-      "original": "Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma",
-      "url": "https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html",
-      "source": "medicalxpress.com",
+      "headline": "NASA's Roman telescope blocks 99.9999% of a star's light to reveal planets",
+      "original": "NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds",
+      "url": "https://scitechdaily.com/nasas-roman-space-telescope-blocks-99-9999-of-a-stars-light-to-reveal-hidden-worlds/",
+      "source": "scitechdaily.com",
       "paywall": false,
-      "why": "Phase 3 trial met its primary endpoint with a clear benefit."
+      "why": "Technology working: a record-grade result in the search for planets."
     },
     {
-      "headline": "In US trial, short immunotherapy clears detectable myeloma in 92% of patients",
-      "original": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
-      "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
-      "source": "medicalxpress.com",
+      "headline": "British home battery installations keep setting monthly records",
+      "original": "UK residential batteries are on a charge",
+      "url": "https://www.pv-magazine.com/2026/12/14/uk-residential-batteries-are-on-a-charge/",
+      "source": "pv-magazine.com",
       "paywall": false,
-      "why": "Concrete phase 2 trial result with a striking number."
+      "why": "British energy progress with record installations, backed by distributors and utilities."
     },
     {
-      "headline": "In New York, Sunrise Wind offshore farm generates its first electricity",
-      "original": "Sunrise Wind Powers On!",
-      "url": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/",
+      "headline": "In Brazil, poverty falls from 38.9% to 24.8% in four years",
+      "original": "Doomslayer: Retirement Problem, Safer Water, Weight Loss Drug",
+      "url": "https://humanprogress.org/doomslayer-retirement-problem-safer-water-weight-loss-drug/",
+      "source": "humanprogress.org",
+      "paywall": false,
+      "why": "Poverty falling with numbers, four straight annual declines."
+    },
+    {
+      "headline": "JP Morgan's new London headquarters will be Britain's largest office",
+      "original": "JP Morgan’s new London headquarters to be UK’s largest office",
+      "url": "https://www.independent.co.uk/news/uk/home-news/jp-morgan-hq-glass-pyramid-canary-wharf-london-b3101875.html",
+      "source": "Independent",
+      "paywall": false,
+      "why": "Big private investment in London, a vote of confidence in the City."
+    },
+    {
+      "headline": "In Germany, a 4 GWh battery will replace coal at Boxberg",
+      "original": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
+      "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant/",
       "source": "cleantechnica.com",
       "paywall": false,
-      "why": "Large clean energy project now producing power."
+      "why": "Deal signed for one of Europe's largest batteries at a coal site."
     },
     {
-      "headline": "Hampshire firm creates fix to make Class 150 trains more reliable",
-      "original": "Hampshire firm solves Class 150/2 issues",
-      "url": "https://www.railadvent.co.uk/2026/12/hampshire-firm-solves-class-150-2-issues.html",
-      "source": "railadvent.co.uk",
+      "headline": "Harry Kane named BBC Sports Personality of the Year 2026",
+      "original": "Kane wins BBC Sports Personality of the Year 2026",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "paywall": false,
-      "why": "British engineering firm solving a real rail reliability problem."
+      "why": "A British sporting win and a personal achievement."
     },
     {
-      "headline": "Windrose electric lorry drives 206,760 miles in a year",
-      "original": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
-      "url": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/",
-      "source": "electrek.co",
+      "headline": "In California, the world's largest wildlife crossing opens over a 10-lane highway",
+      "original": "California Opens World’s Largest Wildlife Crossing Over 10-Lane Highway to Make Way for Lions",
+      "url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
+      "source": "goodnewsnetwork.org",
       "paywall": false,
-      "why": "Electric heavy transport proven with a concrete mileage figure."
+      "why": "Something built and opened, making roads safer for drivers and animals."
     },
     {
-      "headline": "In San Francisco, Zoox robotaxis expand across nearly the whole city",
-      "original": "Zoox Is Expanding Its Service in San Francisco",
-      "url": "https://cleantechnica.com/2026/12/11/zoox-is-expanding-its-service-in-san-francisco/",
-      "source": "cleantechnica.com",
+      "headline": "US startup Karman raises $320 million to scale rocket-derived data centre cooling",
+      "original": "US heat pump startup raises $320 million in funding round",
+      "url": "https://www.pv-magazine.com/2026/12/14/us-heat-pump-startup-raises-320-million-in-funding-round/",
+      "source": "pv-magazine.com",
       "paywall": false,
-      "why": "Driverless ride service has launched and widened."
+      "why": "Large private investment in working energy-saving technology."
     },
     {
-      "headline": "NASA's Roman telescope captures galactic collision aftermath in nine hours",
-      "original": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
-      "source": "sciencedaily.com",
+      "headline": "London-listed Winvia sells Romanian arm for over £150m",
+      "original": "Prize draw operator Winvia hits jackpot with Romania sale",
+      "url": "https://news.sky.com/story/prize-draw-operator-winvia-hits-jackpot-with-romania-sale-13623366",
+      "source": "Sky News",
       "paywall": false,
-      "why": "New space telescope delivers a striking first result."
-    },
-    {
-      "headline": "Chinese EV brand Zeekr passes one million deliveries",
-      "original": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
-      "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
-      "source": "electrek.co",
-      "paywall": false,
-      "why": "Concrete sales milestone with sales up over 80%."
-    },
-    {
-      "headline": "Tiny Welsh community saves its shop and Post Office",
-      "original": "Tiny Welsh community fought to save their shop and Post Office - then built this",
-      "url": "https://www.walesonline.co.uk/news/wales-news/tiny-welsh-community-fought-save-35042455",
-      "source": "walesonline.co.uk",
-      "paywall": false,
-      "why": "British human-interest story of locals building something lasting."
+      "why": "Deal signed, worth half the firm's market value."
     }
   ]
 }
