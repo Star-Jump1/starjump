@@ -1,86 +1,86 @@
 {
-  "created": 1797235617,
-  "created_iso": "2026-12-14T08:06:57.650266+00:00",
+  "created": 1797344194,
+  "created_iso": "2026-12-15T14:16:34.769742+00:00",
   "items": [
     {
-      "headline": "Canada and India agree trade deal cutting or ending most tariffs",
-      "original": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "headline": "Myeloma drug elranatamab leaves 74% without progression at one year",
+      "original": "Immunotherapy significantly improves progression-free survival in multiple myeloma",
+      "url": "https://medicalxpress.com/news/2026-12-immunotherapy-significantly-free-survival-multiple.html",
+      "source": "medicalxpress.com",
       "paywall": false,
-      "why": "Trade deal concluded, lowering tariffs between two large economies."
+      "why": "Phase 3 trial result with a clear survival number"
     },
     {
-      "headline": "NASA's Roman telescope blocks 99.9999% of a star's light to reveal planets",
-      "original": "NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds",
-      "url": "https://scitechdaily.com/nasas-roman-space-telescope-blocks-99-9999-of-a-stars-light-to-reveal-hidden-worlds/",
-      "source": "scitechdaily.com",
+      "headline": "Sickle cell drug etavopivat cuts pain crises in phase 3 trial",
+      "original": "Etavopivat reduces pain crises and improves hemoglobin in people with sickle cell disease",
+      "url": "https://medicalxpress.com/news/2026-12-etavopivat-pain-crises-hemoglobin-people.html",
+      "source": "medicalxpress.com",
       "paywall": false,
-      "why": "Technology working: a record-grade result in the search for planets."
+      "why": "Phase 3 trial met both co-primary endpoints"
     },
     {
-      "headline": "British home battery installations keep setting monthly records",
-      "original": "UK residential batteries are on a charge",
-      "url": "https://www.pv-magazine.com/2026/12/14/uk-residential-batteries-are-on-a-charge/",
+      "headline": "In China, second San'ao nuclear reactor connects to the grid",
+      "original": "Second reactor at China's San'ao plant connected to grid",
+      "url": "https://www.world-nuclear-news.org/articles/second-reactor-at-chinas-sanao-connected-to-grid",
+      "source": "world-nuclear-news.org",
+      "paywall": false,
+      "why": "Reactor supplying power, built in under five years"
+    },
+    {
+      "headline": "Currys becomes first UK high street chain to sell plug in solar kits",
+      "original": "Currys first UK high street retailer to sell plug-in solar",
+      "url": "https://www.pv-magazine.com/2026/12/15/currys-first-uk-high-street-retailer-to-sell-plug-in-solar/",
       "source": "pv-magazine.com",
       "paywall": false,
-      "why": "British energy progress with record installations, backed by distributors and utilities."
+      "why": "Launched in over 40 British stores, making solar cheaper to get"
     },
     {
-      "headline": "In Brazil, poverty falls from 38.9% to 24.8% in four years",
-      "original": "Doomslayer: Retirement Problem, Safer Water, Weight Loss Drug",
-      "url": "https://humanprogress.org/doomslayer-retirement-problem-safer-water-weight-loss-drug/",
-      "source": "humanprogress.org",
+      "headline": "In New York, state's largest offshore wind farm starts sending power",
+      "original": "New York’s largest offshore wind farm is now online",
+      "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online/",
+      "source": "electrek.co",
       "paywall": false,
-      "why": "Poverty falling with numbers, four straight annual declines."
+      "why": "Large wind farm now online despite attempts to block it"
     },
     {
-      "headline": "JP Morgan's new London headquarters will be Britain's largest office",
-      "original": "JP Morgan’s new London headquarters to be UK’s largest office",
-      "url": "https://www.independent.co.uk/news/uk/home-news/jp-morgan-hq-glass-pyramid-canary-wharf-london-b3101875.html",
-      "source": "Independent",
+      "headline": "In Texas, driverless Ikea freight trucks begin daily runs without safety drivers",
+      "original": "Kodiak launches daily driverless freight runs in Texas",
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "source": "theverge.com",
       "paywall": false,
-      "why": "Big private investment in London, a vote of confidence in the City."
+      "why": "Real launch of driverless freight after four years of testing"
     },
     {
-      "headline": "In Germany, a 4 GWh battery will replace coal at Boxberg",
-      "original": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
-      "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant/",
-      "source": "cleantechnica.com",
+      "headline": "Salford Crescent station opens new platform and lift in £21m upgrade",
+      "original": "£21M platform delivered by Kier opens at Salford Crescent station",
+      "url": "https://www.newcivilengineer.com/latest/21m-platform-delivered-by-kier-opens-at-salford-crescent-station-14-12-2026/",
+      "source": "newcivilengineer.com",
       "paywall": false,
-      "why": "Deal signed for one of Europe's largest batteries at a coal site."
+      "why": "British rail capacity built and opened"
     },
     {
-      "headline": "Harry Kane named BBC Sports Personality of the Year 2026",
-      "original": "Kane wins BBC Sports Personality of the Year 2026",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+      "headline": "East Kilbride line gains 350,000 journeys since £144m electrification",
+      "original": "350,000 more journeys at Scottish railway station since £144m project",
+      "url": "https://www.railadvent.co.uk/2026/12/east-kilbride-railway-upgrade-celebrates-first-anniversary-with-passenger-numbers-on-the-rise.html",
+      "source": "railadvent.co.uk",
+      "paywall": false,
+      "why": "British rail upgrade with measured results"
+    },
+    {
+      "headline": "Contracts awarded for £476m West Burton, Britain's largest solar farm",
+      "original": "Contracts awarded for country’s largest solar farm",
+      "url": "https://www.constructionenquirer.com/2026/12/14/contracts-awarded-for-countrys-largest-solar-farm/",
+      "source": "constructionenquirer.com",
+      "paywall": false,
+      "why": "Deals signed to build the UK's biggest solar farm"
+    },
+    {
+      "headline": "Man aged 98 becomes oldest to do 25 press ups in a row",
+      "original": "New press-up world record goes to 98-year-old man",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gn74288r0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "paywall": false,
-      "why": "A British sporting win and a personal achievement."
-    },
-    {
-      "headline": "In California, the world's largest wildlife crossing opens over a 10-lane highway",
-      "original": "California Opens World’s Largest Wildlife Crossing Over 10-Lane Highway to Make Way for Lions",
-      "url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
-      "source": "goodnewsnetwork.org",
-      "paywall": false,
-      "why": "Something built and opened, making roads safer for drivers and animals."
-    },
-    {
-      "headline": "US startup Karman raises $320 million to scale rocket-derived data centre cooling",
-      "original": "US heat pump startup raises $320 million in funding round",
-      "url": "https://www.pv-magazine.com/2026/12/14/us-heat-pump-startup-raises-320-million-in-funding-round/",
-      "source": "pv-magazine.com",
-      "paywall": false,
-      "why": "Large private investment in working energy-saving technology."
-    },
-    {
-      "headline": "London-listed Winvia sells Romanian arm for over £150m",
-      "original": "Prize draw operator Winvia hits jackpot with Romania sale",
-      "url": "https://news.sky.com/story/prize-draw-operator-winvia-hits-jackpot-with-romania-sale-13623366",
-      "source": "Sky News",
-      "paywall": false,
-      "why": "Deal signed, worth half the firm's market value."
+      "why": "A record, and the day's one human-interest story"
     }
   ]
 }
