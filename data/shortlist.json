@@ -1,86 +1,86 @@
 {
-  "created": 1797467243,
-  "created_iso": "2026-12-17T00:27:23.799126+00:00",
+  "created": 1797546132,
+  "created_iso": "2026-12-17T22:22:12.556212+00:00",
   "items": [
     {
-      "headline": "First UK patients get glaucoma laser treatment lasting under a minute",
+      "headline": "Radiant's Kaleidos microreactor reaches first criticality at new US test bed",
+      "original": "First criticality for Kaleidos microreactor",
+      "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor",
+      "source": "world-nuclear-news.org",
+      "paywall": false,
+      "why": "Advanced nuclear reactor has actually switched on, a concrete milestone"
+    },
+    {
+      "headline": "India and EU sign landmark free trade deal",
+      "original": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "paywall": false,
+      "why": "Trade deal signed, opening markets"
+    },
+    {
+      "headline": "First UK patients get glaucoma laser treatment that takes under a minute",
       "original": "First UK patients given new glaucoma laser treatment that takes less than a minute",
       "url": "https://www.independent.co.uk/news/uk/home-news/uk-glaucoma-new-treatment-moorfields-laser-astral-b3104009.html",
       "source": "Independent",
       "paywall": false,
-      "why": "British medical advance already in use, with a concrete time and results."
+      "why": "New British medical treatment now in use, results lasting years"
     },
     {
-      "headline": "In Australia, childhood food allergies fall by a third since infant guidance",
-      "original": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
-      "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
-      "source": "goodnewsnetwork.org",
-      "paywall": false,
-      "why": "Disease falling with a clear number, ten years of results."
-    },
-    {
-      "headline": "Oral drug sevabertinib gives lasting responses in HER2 lung cancer trial",
-      "original": "Targeted therapy provides durable benefit for patients with HER2-mutant lung cancer",
-      "url": "https://medicalxpress.com/news/2026-12-therapy-durable-benefit-patients-her2.html",
-      "source": "medicalxpress.com",
-      "paywall": false,
-      "why": "Trial result showing durable benefit in advanced lung cancer."
-    },
-    {
-      "headline": "In the Philippines, 4.24 GW of new power projects now running",
-      "original": "Philippines nears halfway mark of 10 GW fast-track power program",
-      "url": "https://www.pv-magazine.com/2026/12/16/philippines-nears-halfway-mark-of-10-gw-fast-track-power-program/",
+      "headline": "Solar hits record 12.3% of UK electricity generation",
+      "original": "Solar drives generation record for UK renewables",
+      "url": "https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables/",
       "source": "pv-magazine.com",
       "paywall": false,
-      "why": "Concrete energy capacity built, mostly renewable, with numbers."
+      "why": "British clean power record, backed by numbers"
     },
     {
-      "headline": "Up to 2,700 new homes approved in North Tyneside",
-      "original": "Controversial housing development of up to 2,700 new homes in North Tyneside approved",
-      "url": "https://www.chroniclelive.co.uk/news/north-east-news/controversial-housing-development-up-2700-35066638",
-      "source": "chroniclelive.co.uk",
-      "paywall": false,
-      "why": "British housebuilding approved at scale, with a place and a number."
-    },
-    {
-      "headline": "NASA's Roman telescope blocks 99.9999% of starlight in test",
-      "original": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-      "source": "sciencedaily.com",
-      "paywall": false,
-      "why": "Technology demonstrated, with a precise figure."
-    },
-    {
-      "headline": "Somerset canal holds water again for first time in over a century",
-      "original": "Somerset canal filled for first time in over a century",
-      "url": "https://www.independent.co.uk/news/uk/home-news/somerset-canal-restored-refill-b3104004.html",
-      "source": "Independent",
-      "paywall": false,
-      "why": "British volunteers achieved a real restoration, the day's human-interest pick."
-    },
-    {
-      "headline": "Britain sells 81m sports tickets, most per head in the world",
-      "original": "Britain crowned per-capita sport attendance capital of world",
-      "url": "https://www.cityam.com/britain-crowned-per-capita-sport-attendance-capital-of-world/",
-      "source": "City AM",
-      "paywall": false,
-      "why": "British record in sport and culture, with a number."
-    },
-    {
-      "headline": "Swansea builder posts record results and lifts staff from 242 to 285",
-      "original": "Swansea family-run construction firm posts record financial results",
-      "url": "https://www.business-live.co.uk/enterprise/swansea-family-run-construction-firm-35061645",
-      "source": "business-live.co.uk",
-      "paywall": false,
-      "why": "British firm growing, with record results and new jobs."
-    },
-    {
-      "headline": "BMW builds 100,000th iX3 in under a year, its fastest ramp-up",
+      "headline": "German carmaker BMW builds 100,000 electric iX3s in under a year",
       "original": "BMW can’t build the new iX3 fast enough after a record start",
       "url": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/",
       "source": "electrek.co",
       "paywall": false,
-      "why": "Record production ramp-up with a concrete figure."
+      "why": "Record production ramp-up shows strong demand"
+    },
+    {
+      "headline": "In Dubai, Joby electric air taxi cuts 45-minute trip to 10",
+      "original": "Joby air taxi cuts a 45-min Dubai airport run down to 10 minutes",
+      "url": "https://newatlas.com/aircraft/joby-electric-air-taxi-dubai-marina-vertiport-flights/",
+      "source": "newatlas.com",
+      "paywall": false,
+      "why": "Working technology flown, with a clear time saving"
+    },
+    {
+      "headline": "Glasgow Airport completes 10MW solar plant covering a quarter of its power",
+      "original": "Solar takes off at Glasgow Airport",
+      "url": "https://www.pv-magazine.com/2026/12/17/solar-takes-off-at-glasgow-airport/",
+      "source": "pv-magazine.com",
+      "paywall": false,
+      "why": "Built British solar project, privately financed"
+    },
+    {
+      "headline": "Merck and Moderna mRNA vaccine delays bladder cancer return in trial",
+      "original": "mRNA Vaccine May Delay Bladder Cancer’s Return",
+      "url": "https://humanprogress.org/mrna-vaccine-may-delay-bladder-cancers-return/",
+      "source": "humanprogress.org",
+      "paywall": false,
+      "why": "Trial result announced, a medical advance, though early"
+    },
+    {
+      "headline": "England's esports team crowned champions of Europe",
+      "original": "England's esports team crowned champions of Europe",
+      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "paywall": false,
+      "why": "British sporting win with a named champion"
+    },
+    {
+      "headline": "Havant Thicket, Britain's first new reservoir in 30 years, secures £630m",
+      "original": "Portsmouth Water secures extra £630M to increase Havant Thicket supply capacity by 90Ml",
+      "url": "https://www.newcivilengineer.com/latest/portsmouth-water-secures-630m-extra-funding-to-increase-for-havant-thicket-supply-capacity-by-90ml-17-12-2026/",
+      "source": "newcivilengineer.com",
+      "paywall": false,
+      "why": "Major British infrastructure project funded and moving ahead"
     }
   ]
 }
