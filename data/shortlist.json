@@ -1,86 +1,86 @@
 {
-  "created": 1797344194,
-  "created_iso": "2026-12-15T14:16:34.769742+00:00",
+  "created": 1797467243,
+  "created_iso": "2026-12-17T00:27:23.799126+00:00",
   "items": [
     {
-      "headline": "Myeloma drug elranatamab leaves 74% without progression at one year",
-      "original": "Immunotherapy significantly improves progression-free survival in multiple myeloma",
-      "url": "https://medicalxpress.com/news/2026-12-immunotherapy-significantly-free-survival-multiple.html",
+      "headline": "First UK patients get glaucoma laser treatment lasting under a minute",
+      "original": "First UK patients given new glaucoma laser treatment that takes less than a minute",
+      "url": "https://www.independent.co.uk/news/uk/home-news/uk-glaucoma-new-treatment-moorfields-laser-astral-b3104009.html",
+      "source": "Independent",
+      "paywall": false,
+      "why": "British medical advance already in use, with a concrete time and results."
+    },
+    {
+      "headline": "In Australia, childhood food allergies fall by a third since infant guidance",
+      "original": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
+      "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+      "source": "goodnewsnetwork.org",
+      "paywall": false,
+      "why": "Disease falling with a clear number, ten years of results."
+    },
+    {
+      "headline": "Oral drug sevabertinib gives lasting responses in HER2 lung cancer trial",
+      "original": "Targeted therapy provides durable benefit for patients with HER2-mutant lung cancer",
+      "url": "https://medicalxpress.com/news/2026-12-therapy-durable-benefit-patients-her2.html",
       "source": "medicalxpress.com",
       "paywall": false,
-      "why": "Phase 3 trial result with a clear survival number"
+      "why": "Trial result showing durable benefit in advanced lung cancer."
     },
     {
-      "headline": "Sickle cell drug etavopivat cuts pain crises in phase 3 trial",
-      "original": "Etavopivat reduces pain crises and improves hemoglobin in people with sickle cell disease",
-      "url": "https://medicalxpress.com/news/2026-12-etavopivat-pain-crises-hemoglobin-people.html",
-      "source": "medicalxpress.com",
-      "paywall": false,
-      "why": "Phase 3 trial met both co-primary endpoints"
-    },
-    {
-      "headline": "In China, second San'ao nuclear reactor connects to the grid",
-      "original": "Second reactor at China's San'ao plant connected to grid",
-      "url": "https://www.world-nuclear-news.org/articles/second-reactor-at-chinas-sanao-connected-to-grid",
-      "source": "world-nuclear-news.org",
-      "paywall": false,
-      "why": "Reactor supplying power, built in under five years"
-    },
-    {
-      "headline": "Currys becomes first UK high street chain to sell plug in solar kits",
-      "original": "Currys first UK high street retailer to sell plug-in solar",
-      "url": "https://www.pv-magazine.com/2026/12/15/currys-first-uk-high-street-retailer-to-sell-plug-in-solar/",
+      "headline": "In the Philippines, 4.24 GW of new power projects now running",
+      "original": "Philippines nears halfway mark of 10 GW fast-track power program",
+      "url": "https://www.pv-magazine.com/2026/12/16/philippines-nears-halfway-mark-of-10-gw-fast-track-power-program/",
       "source": "pv-magazine.com",
       "paywall": false,
-      "why": "Launched in over 40 British stores, making solar cheaper to get"
+      "why": "Concrete energy capacity built, mostly renewable, with numbers."
     },
     {
-      "headline": "In New York, state's largest offshore wind farm starts sending power",
-      "original": "New York’s largest offshore wind farm is now online",
-      "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online/",
+      "headline": "Up to 2,700 new homes approved in North Tyneside",
+      "original": "Controversial housing development of up to 2,700 new homes in North Tyneside approved",
+      "url": "https://www.chroniclelive.co.uk/news/north-east-news/controversial-housing-development-up-2700-35066638",
+      "source": "chroniclelive.co.uk",
+      "paywall": false,
+      "why": "British housebuilding approved at scale, with a place and a number."
+    },
+    {
+      "headline": "NASA's Roman telescope blocks 99.9999% of starlight in test",
+      "original": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "source": "sciencedaily.com",
+      "paywall": false,
+      "why": "Technology demonstrated, with a precise figure."
+    },
+    {
+      "headline": "Somerset canal holds water again for first time in over a century",
+      "original": "Somerset canal filled for first time in over a century",
+      "url": "https://www.independent.co.uk/news/uk/home-news/somerset-canal-restored-refill-b3104004.html",
+      "source": "Independent",
+      "paywall": false,
+      "why": "British volunteers achieved a real restoration, the day's human-interest pick."
+    },
+    {
+      "headline": "Britain sells 81m sports tickets, most per head in the world",
+      "original": "Britain crowned per-capita sport attendance capital of world",
+      "url": "https://www.cityam.com/britain-crowned-per-capita-sport-attendance-capital-of-world/",
+      "source": "City AM",
+      "paywall": false,
+      "why": "British record in sport and culture, with a number."
+    },
+    {
+      "headline": "Swansea builder posts record results and lifts staff from 242 to 285",
+      "original": "Swansea family-run construction firm posts record financial results",
+      "url": "https://www.business-live.co.uk/enterprise/swansea-family-run-construction-firm-35061645",
+      "source": "business-live.co.uk",
+      "paywall": false,
+      "why": "British firm growing, with record results and new jobs."
+    },
+    {
+      "headline": "BMW builds 100,000th iX3 in under a year, its fastest ramp-up",
+      "original": "BMW can’t build the new iX3 fast enough after a record start",
+      "url": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/",
       "source": "electrek.co",
       "paywall": false,
-      "why": "Large wind farm now online despite attempts to block it"
-    },
-    {
-      "headline": "In Texas, driverless Ikea freight trucks begin daily runs without safety drivers",
-      "original": "Kodiak launches daily driverless freight runs in Texas",
-      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "source": "theverge.com",
-      "paywall": false,
-      "why": "Real launch of driverless freight after four years of testing"
-    },
-    {
-      "headline": "Salford Crescent station opens new platform and lift in £21m upgrade",
-      "original": "£21M platform delivered by Kier opens at Salford Crescent station",
-      "url": "https://www.newcivilengineer.com/latest/21m-platform-delivered-by-kier-opens-at-salford-crescent-station-14-12-2026/",
-      "source": "newcivilengineer.com",
-      "paywall": false,
-      "why": "British rail capacity built and opened"
-    },
-    {
-      "headline": "East Kilbride line gains 350,000 journeys since £144m electrification",
-      "original": "350,000 more journeys at Scottish railway station since £144m project",
-      "url": "https://www.railadvent.co.uk/2026/12/east-kilbride-railway-upgrade-celebrates-first-anniversary-with-passenger-numbers-on-the-rise.html",
-      "source": "railadvent.co.uk",
-      "paywall": false,
-      "why": "British rail upgrade with measured results"
-    },
-    {
-      "headline": "Contracts awarded for £476m West Burton, Britain's largest solar farm",
-      "original": "Contracts awarded for country’s largest solar farm",
-      "url": "https://www.constructionenquirer.com/2026/12/14/contracts-awarded-for-countrys-largest-solar-farm/",
-      "source": "constructionenquirer.com",
-      "paywall": false,
-      "why": "Deals signed to build the UK's biggest solar farm"
-    },
-    {
-      "headline": "Man aged 98 becomes oldest to do 25 press ups in a row",
-      "original": "New press-up world record goes to 98-year-old man",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gn74288r0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "paywall": false,
-      "why": "A record, and the day's one human-interest story"
+      "why": "Record production ramp-up with a concrete figure."
     }
   ]
 }
