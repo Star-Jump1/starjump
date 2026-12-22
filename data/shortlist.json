@@ -1,86 +1,86 @@
 {
-  "created": 1797900946,
-  "created_iso": "2026-12-22T00:55:46.464425+00:00",
+  "created": 1797981946,
+  "created_iso": "2026-12-22T23:25:46.637466+00:00",
   "items": [
     {
-      "headline": "US approves first weekly GLP-1 and amylin weight-loss injection",
-      "original": "First next-gen weight-loss drug of its kind hits US shelves within weeks",
-      "url": "https://newatlas.com/diet-nutrition/first-next-gen-weight-loss-drug/",
-      "source": "newatlas.com",
-      "paywall": false,
-      "why": "Regulatory approval after strong final trials; a concrete medical advance."
-    },
-    {
-      "headline": "Chinese fusion startup breaks 23-year-old record for longest plasma run",
-      "original": "Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run",
-      "url": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/",
-      "source": "singularityhub.com",
-      "paywall": false,
-      "why": "A concrete record in fusion technology."
-    },
-    {
-      "headline": "SpaceX catches Starship booster in its launch tower arms after launch",
-      "original": "SpaceX successfully catches booster after Starship rocket launch",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "headline": "SpaceX catches both Starship booster and ship in world first",
+      "original": "SpaceX makes historic double catch of Starship rocket",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "paywall": false,
-      "why": "Technology that works; a launch and catch already achieved."
+      "why": "Concrete first: both stages of an orbital rocket recovered, free to read."
     },
     {
-      "headline": "Sjögren's disease gets its first treatment after antibody trials succeed",
-      "original": "Sjögren’s disease, a poorly understood autoimmune condition, gets its first treatment",
-      "url": "https://www.science.org/content/article/sjögren-s-disease-poorly-understood-autoimmune-condition-gets-its-first-treatment",
-      "source": "science.org",
-      "paywall": false,
-      "why": "First-ever treatment, backed by clinical trial results."
-    },
-    {
-      "headline": "South Wales solar farm sells power direct to 150 businesses",
-      "original": "South Wales solar farm bypasses wholesale electricity market to supply 150 customers",
-      "url": "https://www.pv-magazine.com/2026/12/21/south-wales-solar-farm-bypasses-wholesale-electricity-market-to-supply-150-customers/",
+      "headline": "Scotland approves Fife solar site and 1.6 GW of battery storage",
+      "original": "Scottish government approves solar co-location in Fife, three standalone BESS",
+      "url": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess/",
       "source": "pv-magazine.com",
       "paywall": false,
-      "why": "British 9.99 MW site built and supplying, bypassing the wholesale market."
+      "why": "British energy projects consented, with named place and capacity."
     },
     {
-      "headline": "Two Manchester towers with 723 homes win approval",
-      "original": "Gary Neville's Relentless wins approval for two new Manchester towers with 723 homes",
-      "url": "https://www.business-live.co.uk/commercial-property/gary-nevilles-relentless-wins-approval-35077257",
+      "headline": "In Germany, 2.23 GW of solar awarded at a lower price",
+      "original": "Germany awards 2.23 GW in oversubscribed solar auction",
+      "url": "https://www.pv-magazine.com/2026/12/22/germany-awards-2-23-gw-in-oversubscribed-solar-auction/",
+      "source": "pv-magazine.com",
+      "paywall": false,
+      "why": "Cheaper clean power, with a number and a falling price."
+    },
+    {
+      "headline": "In Denmark, almost nobody buys a new petrol car any more",
+      "original": "Denmark is the second country where *nobody* buys gas cars anymore",
+      "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
+      "source": "electrek.co",
+      "paywall": false,
+      "why": "Concrete national milestone for clean transport."
+    },
+    {
+      "headline": "Blood test spots lung and breast cancer treatment resistance months early",
+      "original": "Liquid biopsy predicts cancer progression months before imaging tests",
+      "url": "https://medicalxpress.com/news/2026-12-liquid-biopsy-cancer-months-imaging.html",
+      "source": "medicalxpress.com",
+      "paywall": false,
+      "why": "Medical result with a number: about five months' warning."
+    },
+    {
+      "headline": "Four historically polluted parts of Cardiff see air quality improve",
+      "original": "Four parts of Cardiff with historically high pollution levels see significant improvement",
+      "url": "https://www.walesonline.co.uk/news/wales-news/four-parts-cardiff-historically-high-35068040",
+      "source": "walesonline.co.uk",
+      "paywall": false,
+      "why": "British trend of cleaner air in named places."
+    },
+    {
+      "headline": "Babcock to build armoured vehicles at Devonport, creating jobs",
+      "original": "Babcock to build armoured vehicles at Devonport, creating jobs",
+      "url": "https://www.business-live.co.uk/enterprise/babcock-build-armoured-vehicles-devonport-35091355",
       "source": "business-live.co.uk",
       "paywall": false,
-      "why": "British housebuilding approved, with a number and a place."
+      "why": "British manufacturing investment and new jobs at a named site."
     },
     {
-      "headline": "In Idaho, MARVEL microreactor starts up, first new US research reactor in five decades",
-      "original": "First criticality for MARVEL research reactor",
-      "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-marvel-research-reactor",
-      "source": "world-nuclear-news.org",
-      "paywall": false,
-      "why": "A reactor built and started; a concrete nuclear first."
-    },
-    {
-      "headline": "Dad sails solo across the Atlantic less than a year after cancer diagnosis",
-      "original": "Dad who beat cancer sails solo across the Atlantic less than a year after diagnosis",
+      "headline": "After cancer treatment, Briton Luke Rossiter sails the Atlantic solo",
+      "original": "Cancer treatment left me unable to get out of bed - I've now sailed the Atlantic solo",
       "url": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "paywall": false,
-      "why": "British human-interest story of real achievement; the one allowed today."
+      "why": "British personal achievement; the day's one human-interest story."
     },
     {
-      "headline": "Wimbledon wins Court of Appeal ruling for its £200m expansion",
-      "original": "Wimbledon £200m expansion plan gets major boost after court decision",
-      "url": "https://www.cityam.com/wimbledon-200m-expansion-plan-gets-major-boost-after-court-decision/",
-      "source": "City AM",
+      "headline": "In the US, Slate Auto starts production of its low-cost electric pickup",
+      "original": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "source": "techcrunch.com",
       "paywall": false,
-      "why": "British building project cleared in court, with a figure attached."
+      "why": "Real launch: a cheap, simple EV now in production."
     },
     {
-      "headline": "In China, electric cars reach record 73% of new car sales in November",
-      "original": "EV Share Jumps to 73%(!) and Chinese Startups Shine — China EV Sales Report for November",
-      "url": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november/",
-      "source": "cleantechnica.com",
+      "headline": "US scientists map the entire mouse brain down to individual neurons",
+      "original": "Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail",
+      "url": "https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/",
+      "source": "singularityhub.com",
       "paywall": false,
-      "why": "Clear trend with numbers showing clean transport growing fast."
+      "why": "Completed scientific achievement at neuron-level detail."
     }
   ]
 }
