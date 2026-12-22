@@ -1,86 +1,86 @@
 {
-  "created": 1797803433,
-  "created_iso": "2026-12-20T21:50:33.180509+00:00",
+  "created": 1797900946,
+  "created_iso": "2026-12-22T00:55:46.464425+00:00",
   "items": [
     {
-      "headline": "Oxford firm Oxa's AI becomes first to win EU machinery safety certification",
-      "original": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
-      "url": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
-      "source": "electrek.co",
+      "headline": "US approves first weekly GLP-1 and amylin weight-loss injection",
+      "original": "First next-gen weight-loss drug of its kind hits US shelves within weeks",
+      "url": "https://newatlas.com/diet-nutrition/first-next-gen-weight-loss-drug/",
+      "source": "newatlas.com",
       "paywall": false,
-      "why": "British firm achieves a world first with concrete certification"
+      "why": "Regulatory approval after strong final trials; a concrete medical advance."
     },
     {
-      "headline": "Birmingham-led team confirms 100 new gravitational wave signals from colliding black holes",
-      "original": "Gravitational wave discoveries reveal black hole mysteries",
-      "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
-      "source": "phys.org",
+      "headline": "Chinese fusion startup breaks 23-year-old record for longest plasma run",
+      "original": "Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run",
+      "url": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/",
+      "source": "singularityhub.com",
       "paywall": false,
-      "why": "Concrete science result with British involvement"
+      "why": "A concrete record in fusion technology."
     },
     {
-      "headline": "England beat South Africa in first Test in Johannesburg",
-      "original": "England vs South Africa player ratings as ‘godlike’ Root outshines 1/10 Brook",
-      "url": "https://inews.co.uk/sport/cricket/england-south-africa-player-ratings-joe-root-harry-brook-4963724",
-      "source": "i",
-      "paywall": false,
-      "why": "British sporting win, already happened"
-    },
-    {
-      "headline": "South Shields college development approved workshops as building continues",
-      "original": "Workshops approved at new Tyneside college development to incorporate world-leading marine school",
-      "url": "https://www.chroniclelive.co.uk/news/north-east-news/workshops-approved-new-tyneside-college-35079530",
-      "source": "chroniclelive.co.uk",
-      "paywall": false,
-      "why": "British construction under way, with a marine school included"
-    },
-    {
-      "headline": "Stadler delivers final train, completing Swiss railway's largest ever fleet order",
-      "original": "Stadler completes world-record fleet for Swiss railway",
-      "url": "https://www.railadvent.co.uk/2026/12/stadler-completes-world-record-fleet-for-swiss-railway.html",
-      "source": "railadvent.co.uk",
-      "paywall": false,
-      "why": "Completed delivery, a record procurement programme"
-    },
-    {
-      "headline": "NASA's new Roman space telescope returns its first images",
-      "original": "First images from Roman telescope foretell bright future",
-      "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
-      "source": "phys.org",
-      "paywall": false,
-      "why": "Completed launch milestone with real observations"
-    },
-    {
-      "headline": "Caterpillar launches 2,682 horsepower electric mining shovel",
-      "original": "Million pound monster: Cat’s new 2,682 hp mining machine can move mountains",
-      "url": "https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/",
-      "source": "electrek.co",
-      "paywall": false,
-      "why": "Working zero-emission technology launched, with figures"
-    },
-    {
-      "headline": "Gaia data release reveals thousands of new planet candidates beyond our solar system",
-      "original": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
-      "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
-      "source": "phys.org",
-      "paywall": false,
-      "why": "Large data release already published, concrete discovery numbers"
-    },
-    {
-      "headline": "Hitachi and Toshiba sign deal to supply 12 high-speed trains to Taiwan",
-      "original": "Hitachi and Toshiba to supply 12 high-speed trains to Taiwan",
-      "url": "https://www.railadvent.co.uk/2026/12/hitachi-and-toshiba-to-supply-12-high-speed-trains-to-taiwan.html",
-      "source": "railadvent.co.uk",
-      "paywall": false,
-      "why": "Signed export deal with a clear number"
-    },
-    {
-      "headline": "Kent Wildlife Trust buys ancient woodland to expand nature reserve",
-      "original": "Ancient woodland purchase expands nature reserve",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+      "headline": "SpaceX catches Starship booster in its launch tower arms after launch",
+      "original": "SpaceX successfully catches booster after Starship rocket launch",
+      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "paywall": false,
-      "why": "Completed purchase, concrete place and outcome"
+      "why": "Technology that works; a launch and catch already achieved."
+    },
+    {
+      "headline": "Sjögren's disease gets its first treatment after antibody trials succeed",
+      "original": "Sjögren’s disease, a poorly understood autoimmune condition, gets its first treatment",
+      "url": "https://www.science.org/content/article/sjögren-s-disease-poorly-understood-autoimmune-condition-gets-its-first-treatment",
+      "source": "science.org",
+      "paywall": false,
+      "why": "First-ever treatment, backed by clinical trial results."
+    },
+    {
+      "headline": "South Wales solar farm sells power direct to 150 businesses",
+      "original": "South Wales solar farm bypasses wholesale electricity market to supply 150 customers",
+      "url": "https://www.pv-magazine.com/2026/12/21/south-wales-solar-farm-bypasses-wholesale-electricity-market-to-supply-150-customers/",
+      "source": "pv-magazine.com",
+      "paywall": false,
+      "why": "British 9.99 MW site built and supplying, bypassing the wholesale market."
+    },
+    {
+      "headline": "Two Manchester towers with 723 homes win approval",
+      "original": "Gary Neville's Relentless wins approval for two new Manchester towers with 723 homes",
+      "url": "https://www.business-live.co.uk/commercial-property/gary-nevilles-relentless-wins-approval-35077257",
+      "source": "business-live.co.uk",
+      "paywall": false,
+      "why": "British housebuilding approved, with a number and a place."
+    },
+    {
+      "headline": "In Idaho, MARVEL microreactor starts up, first new US research reactor in five decades",
+      "original": "First criticality for MARVEL research reactor",
+      "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-marvel-research-reactor",
+      "source": "world-nuclear-news.org",
+      "paywall": false,
+      "why": "A reactor built and started; a concrete nuclear first."
+    },
+    {
+      "headline": "Dad sails solo across the Atlantic less than a year after cancer diagnosis",
+      "original": "Dad who beat cancer sails solo across the Atlantic less than a year after diagnosis",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "paywall": false,
+      "why": "British human-interest story of real achievement; the one allowed today."
+    },
+    {
+      "headline": "Wimbledon wins Court of Appeal ruling for its £200m expansion",
+      "original": "Wimbledon £200m expansion plan gets major boost after court decision",
+      "url": "https://www.cityam.com/wimbledon-200m-expansion-plan-gets-major-boost-after-court-decision/",
+      "source": "City AM",
+      "paywall": false,
+      "why": "British building project cleared in court, with a figure attached."
+    },
+    {
+      "headline": "In China, electric cars reach record 73% of new car sales in November",
+      "original": "EV Share Jumps to 73%(!) and Chinese Startups Shine — China EV Sales Report for November",
+      "url": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november/",
+      "source": "cleantechnica.com",
+      "paywall": false,
+      "why": "Clear trend with numbers showing clean transport growing fast."
     }
   ]
 }
