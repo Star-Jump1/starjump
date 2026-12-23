@@ -1,86 +1,86 @@
 {
-  "created": 1797981946,
-  "created_iso": "2026-12-22T23:25:46.637466+00:00",
+  "created": 1798068155,
+  "created_iso": "2026-12-23T23:22:35.604733+00:00",
   "items": [
     {
-      "headline": "SpaceX catches both Starship booster and ship in world first",
-      "original": "SpaceX makes historic double catch of Starship rocket",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "headline": "SpaceX catches both stages of Starship in first full orbital rocket recovery",
+      "original": "SpaceX nails historic double catch and first full orbital recovery",
+      "url": "https://newatlas.com/space-systems/spacex-starship-historic-full-orbital-recovery/",
+      "source": "newatlas.com",
+      "paywall": false,
+      "why": "Historic first: full recovery of an orbital rocket, already achieved."
+    },
+    {
+      "headline": "East Anglia Three offshore wind farm starts powering 1 million UK homes",
+      "original": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
+      "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+      "source": "goodnewsnetwork.org",
+      "paywall": false,
+      "why": "Huge British clean power project now generating, with numbers."
+    },
+    {
+      "headline": "British firm Power Roll's printable solar film sets global efficiency record",
+      "original": "Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!",
+      "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/",
+      "source": "cleantechnica.com",
+      "paywall": false,
+      "why": "British invention setting a concrete world record in solar."
+    },
+    {
+      "headline": "Surgeons in the US operate remotely on ten patients in Angola, no complications",
+      "original": "Robotic telesurgery brings surgical expertise across continents",
+      "url": "https://www.nature.com/articles/d41586-026-03946-8",
+      "source": "nature.com",
+      "paywall": false,
+      "why": "Completed trial result showing surgical expertise reaching new places."
+    },
+    {
+      "headline": "Scottish trial shows statins in middle age protect hearts for 30 years",
+      "original": "Landmark 30-Year Study Reveals Lasting Benefits of Statins",
+      "url": "https://scitechdaily.com/landmark-30-year-study-reveals-lasting-benefits-of-statins/",
+      "source": "scitechdaily.com",
+      "paywall": false,
+      "why": "Longest statin follow-up gives firm health results from a Scottish trial."
+    },
+    {
+      "headline": "Tunnelling begins on the £11bn Lower Thames Crossing",
+      "original": "Lower Thames Crossing tunnel construction begins",
+      "url": "https://www.newcivilengineer.com/latest/lower-thames-crossing-tunnel-construction-begins-23-12-2026/",
+      "source": "newcivilengineer.com",
+      "paywall": false,
+      "why": "Major British road construction has started."
+    },
+    {
+      "headline": "In Texas, Tesla delivers first driverless Cybercab to a private buyer",
+      "original": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "source": "theverge.com",
+      "paywall": false,
+      "why": "Technology launch: first driverless vehicle delivered to a private owner."
+    },
+    {
+      "headline": "Cambridge reaches 30 unicorn businesses, each valued at over $1bn",
+      "original": "Cambridge reaches 30 unicorn businesses, highlighting Britain's potential as an Innovation Nation.",
+      "url": "https://www.cam.ac.uk/news/cambridge-reaches-30-unicorn-businesses-highlighting-britains-potential-as-an-innovation-nation",
+      "source": "cam.ac.uk",
+      "paywall": false,
+      "why": "British business milestone with a clear number."
+    },
+    {
+      "headline": "Kenya declared free of Ebola after 42 days with no new cases",
+      "original": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "paywall": false,
-      "why": "Concrete first: both stages of an orbital rocket recovered, free to read."
+      "why": "Outbreak ended with concrete numbers: nine cases, 42 days clear."
     },
     {
-      "headline": "Scotland approves Fife solar site and 1.6 GW of battery storage",
-      "original": "Scottish government approves solar co-location in Fife, three standalone BESS",
-      "url": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess/",
-      "source": "pv-magazine.com",
+      "headline": "In Spain, upgraded Mediterranean diet cuts type 2 diabetes risk by 31%",
+      "original": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+      "source": "sciencedaily.com",
       "paywall": false,
-      "why": "British energy projects consented, with named place and capacity."
-    },
-    {
-      "headline": "In Germany, 2.23 GW of solar awarded at a lower price",
-      "original": "Germany awards 2.23 GW in oversubscribed solar auction",
-      "url": "https://www.pv-magazine.com/2026/12/22/germany-awards-2-23-gw-in-oversubscribed-solar-auction/",
-      "source": "pv-magazine.com",
-      "paywall": false,
-      "why": "Cheaper clean power, with a number and a falling price."
-    },
-    {
-      "headline": "In Denmark, almost nobody buys a new petrol car any more",
-      "original": "Denmark is the second country where *nobody* buys gas cars anymore",
-      "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
-      "source": "electrek.co",
-      "paywall": false,
-      "why": "Concrete national milestone for clean transport."
-    },
-    {
-      "headline": "Blood test spots lung and breast cancer treatment resistance months early",
-      "original": "Liquid biopsy predicts cancer progression months before imaging tests",
-      "url": "https://medicalxpress.com/news/2026-12-liquid-biopsy-cancer-months-imaging.html",
-      "source": "medicalxpress.com",
-      "paywall": false,
-      "why": "Medical result with a number: about five months' warning."
-    },
-    {
-      "headline": "Four historically polluted parts of Cardiff see air quality improve",
-      "original": "Four parts of Cardiff with historically high pollution levels see significant improvement",
-      "url": "https://www.walesonline.co.uk/news/wales-news/four-parts-cardiff-historically-high-35068040",
-      "source": "walesonline.co.uk",
-      "paywall": false,
-      "why": "British trend of cleaner air in named places."
-    },
-    {
-      "headline": "Babcock to build armoured vehicles at Devonport, creating jobs",
-      "original": "Babcock to build armoured vehicles at Devonport, creating jobs",
-      "url": "https://www.business-live.co.uk/enterprise/babcock-build-armoured-vehicles-devonport-35091355",
-      "source": "business-live.co.uk",
-      "paywall": false,
-      "why": "British manufacturing investment and new jobs at a named site."
-    },
-    {
-      "headline": "After cancer treatment, Briton Luke Rossiter sails the Atlantic solo",
-      "original": "Cancer treatment left me unable to get out of bed - I've now sailed the Atlantic solo",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "paywall": false,
-      "why": "British personal achievement; the day's one human-interest story."
-    },
-    {
-      "headline": "In the US, Slate Auto starts production of its low-cost electric pickup",
-      "original": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "source": "techcrunch.com",
-      "paywall": false,
-      "why": "Real launch: a cheap, simple EV now in production."
-    },
-    {
-      "headline": "US scientists map the entire mouse brain down to individual neurons",
-      "original": "Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail",
-      "url": "https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/",
-      "source": "singularityhub.com",
-      "paywall": false,
-      "why": "Completed scientific achievement at neuron-level detail."
+      "why": "Major six-year trial with a clear health result."
     }
   ]
 }
