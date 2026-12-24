@@ -1,86 +1,86 @@
 {
-  "created": 1798068155,
-  "created_iso": "2026-12-23T23:22:35.604733+00:00",
+  "created": 1798153766,
+  "created_iso": "2026-12-24T23:09:26.627717+00:00",
   "items": [
     {
-      "headline": "SpaceX catches both stages of Starship in first full orbital rocket recovery",
-      "original": "SpaceX nails historic double catch and first full orbital recovery",
-      "url": "https://newatlas.com/space-systems/spacex-starship-historic-full-orbital-recovery/",
-      "source": "newatlas.com",
+      "headline": "SpaceX becomes first to recover every stage of an orbital rocket",
+      "original": "Humanity now has its first Fully Recoverable Rocket",
+      "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+      "source": "nasaspaceflight.com",
       "paywall": false,
-      "why": "Historic first: full recovery of an orbital rocket, already achieved."
+      "why": "A world first in launch technology that has already happened"
     },
     {
-      "headline": "East Anglia Three offshore wind farm starts powering 1 million UK homes",
-      "original": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
-      "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
-      "source": "goodnewsnetwork.org",
-      "paywall": false,
-      "why": "Huge British clean power project now generating, with numbers."
-    },
-    {
-      "headline": "British firm Power Roll's printable solar film sets global efficiency record",
+      "headline": "British firm Power Roll sets global efficiency record for printable solar film",
       "original": "Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!",
       "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/",
       "source": "cleantechnica.com",
       "paywall": false,
-      "why": "British invention setting a concrete world record in solar."
+      "why": "British invention with a published record result"
     },
     {
-      "headline": "Surgeons in the US operate remotely on ten patients in Angola, no complications",
-      "original": "Robotic telesurgery brings surgical expertise across continents",
-      "url": "https://www.nature.com/articles/d41586-026-03946-8",
-      "source": "nature.com",
+      "headline": "In Indiana, Mammoth Solar adds 900 MW, reaching 1.3 GW",
+      "original": "One of the US’s largest solar farms just added 2 million panels",
+      "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
+      "source": "electrek.co",
       "paywall": false,
-      "why": "Completed trial result showing surgical expertise reaching new places."
+      "why": "Large solar capacity actually built, with clear numbers"
     },
     {
-      "headline": "Scottish trial shows statins in middle age protect hearts for 30 years",
-      "original": "Landmark 30-Year Study Reveals Lasting Benefits of Statins",
-      "url": "https://scitechdaily.com/landmark-30-year-study-reveals-lasting-benefits-of-statins/",
+      "headline": "Lincolnshire 381 MW solar and storage plant gets approval",
+      "original": "UK government approves 381 MW solar plant with storage in Lincolnshire",
+      "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire/",
+      "source": "pv-magazine.com",
+      "paywall": false,
+      "why": "British power project consented, with concrete capacity figures"
+    },
+    {
+      "headline": "NASA's Roman Space Telescope releases its first seven images",
+      "original": "NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images",
+      "url": "https://scitechdaily.com/nasas-powerful-new-roman-space-telescope-unveils-its-first-stunning-images/",
       "source": "scitechdaily.com",
       "paywall": false,
-      "why": "Longest statin follow-up gives firm health results from a Scottish trial."
+      "why": "New telescope working and delivering results"
     },
     {
-      "headline": "Tunnelling begins on the £11bn Lower Thames Crossing",
-      "original": "Lower Thames Crossing tunnel construction begins",
-      "url": "https://www.newcivilengineer.com/latest/lower-thames-crossing-tunnel-construction-begins-23-12-2026/",
-      "source": "newcivilengineer.com",
+      "headline": "All 19 Chinese cars tested earn five stars from Euro NCAP",
+      "original": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+      "url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
+      "source": "electrek.co",
       "paywall": false,
-      "why": "Major British road construction has started."
+      "why": "Safety result with hard numbers, from independent testing"
     },
     {
-      "headline": "In Texas, Tesla delivers first driverless Cybercab to a private buyer",
-      "original": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "source": "theverge.com",
+      "headline": "Jeremy Clarkson's Hawkstone brewery more than doubles profit to £2.5m",
+      "original": "Jeremy Clarkson’s Hawkstone doubles profit",
+      "url": "https://www.cityam.com/jeremy-clarksons-hawkstone-doubles-profit/",
+      "source": "City AM",
       "paywall": false,
-      "why": "Technology launch: first driverless vehicle delivered to a private owner."
+      "why": "British firm growing, with profit figures"
     },
     {
-      "headline": "Cambridge reaches 30 unicorn businesses, each valued at over $1bn",
-      "original": "Cambridge reaches 30 unicorn businesses, highlighting Britain's potential as an Innovation Nation.",
-      "url": "https://www.cam.ac.uk/news/cambridge-reaches-30-unicorn-businesses-highlighting-britains-potential-as-an-innovation-nation",
-      "source": "cam.ac.uk",
-      "paywall": false,
-      "why": "British business milestone with a clear number."
-    },
-    {
-      "headline": "Kenya declared free of Ebola after 42 days with no new cases",
-      "original": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "headline": "Beavers return to West Yorkshire estate after 500 years",
+      "original": "Beavers return to valley after 500-year absence",
+      "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "paywall": false,
-      "why": "Outbreak ended with concrete numbers: nine cases, 42 days clear."
+      "why": "British wildlife recovery, a concrete place and result"
     },
     {
-      "headline": "In Spain, upgraded Mediterranean diet cuts type 2 diabetes risk by 31%",
-      "original": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
-      "source": "sciencedaily.com",
+      "headline": "In China, coal plant retrofitted with 480 MWh molten salt storage",
+      "original": "China retrofits coal plant with 480 MWh of molten salt storage",
+      "url": "https://www.pv-magazine.com/2026/12/24/china-retrofits-coal-plant-with-480-mwh-of-molten-salt-storage/",
+      "source": "pv-magazine.com",
       "paywall": false,
-      "why": "Major six-year trial with a clear health result."
+      "why": "Energy storage built and running, with a capacity figure"
+    },
+    {
+      "headline": "US approves first urine tests to screen for xylazine",
+      "original": "FDA authorizes 2 tests to screen urine for xylazine",
+      "url": "https://medicalxpress.com/news/2026-12-fda-authorizes-screen-urine-xylazine.html",
+      "source": "medicalxpress.com",
+      "paywall": false,
+      "why": "First authorisations, a concrete step against a deadly drug"
     }
   ]
 }
