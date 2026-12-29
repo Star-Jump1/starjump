@@ -1,86 +1,86 @@
 {
-  "created": 1798410836,
-  "created_iso": "2026-12-27T22:33:56.531124+00:00",
+  "created": 1798509704,
+  "created_iso": "2026-12-29T02:01:44.769173+00:00",
   "items": [
     {
-      "headline": "New stool test detects 90% of colorectal cancer cases",
-      "original": "New stool test detects 90% of colorectal cancer cases",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "source": "sciencedaily.com",
-      "paywall": false,
-      "why": "Concrete medical test result with a strong detection rate"
-    },
-    {
-      "headline": "BYD opens its 3,000th flash-charging station, now reaching China's coldest highways",
-      "original": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
-      "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+      "headline": "UK's largest offshore wind turbines start sending power to the grid off Scotland",
+      "original": "The UK’s largest offshore wind turbines just came online",
+      "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/",
       "source": "electrek.co",
       "paywall": false,
-      "why": "Real EV charging rollout with a concrete number"
+      "why": "British, built and live, with 72 turbines to power half of Scotland's homes"
     },
     {
-      "headline": "Chinese Denza hypercar sets production electric car record at the Nürburgring",
-      "original": "1,582-hp hypercar takes the production EV Nürburgring crown",
-      "url": "https://newatlas.com/automotive/denza-nurburgring-record/",
-      "source": "newatlas.com",
-      "paywall": false,
-      "why": "A record lap time, with a concrete result"
-    },
-    {
-      "headline": "In California, 25 new turbines replace 161 old ones and make more power",
-      "original": "Don’t Count The US Wind Industry Out Yet",
-      "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
-      "source": "cleantechnica.com",
-      "paywall": false,
-      "why": "Built and working, more clean power from less land"
-    },
-    {
-      "headline": "Wigan pie-maker crowned Supreme Champion and now sells out in Aldi",
-      "original": "From becoming Supreme Champion to selling out in Aldi: The remarkable year for one Wigan pie-maker",
-      "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/becoming-supreme-champion-selling-out-35076842",
-      "source": "manchestereveningnews.co.uk",
-      "paywall": false,
-      "why": "British small firm win with concrete success"
-    },
-    {
-      "headline": "Investors create England's largest commercial forest scheme in 40 years, in County Durham",
-      "original": "How investors are creating one of the country's largest forests in decades, in County Durham",
-      "url": "https://www.chroniclelive.co.uk/news/north-east-news/how-investors-creating-one-countrys-35080358",
-      "source": "chroniclelive.co.uk",
-      "paywall": false,
-      "why": "British private investment, approved and under way"
-    },
-    {
-      "headline": "Los Angeles captures 3.3bn gallons of storm water, enough for 5,000 pools",
-      "original": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
-      "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+      "headline": "In China, new CT scanners cut patient radiation by up to 90%",
+      "original": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+      "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
       "source": "goodnewsnetwork.org",
       "paywall": false,
-      "why": "Concrete result with numbers, water security gain"
+      "why": "Medical technology in commercial hospital use, with a clear number"
     },
     {
-      "headline": "Astronauts replace failed coolant pump module on the International Space Station",
-      "original": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
-      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
-      "source": "space.com",
+      "headline": "US blood test for Alzheimer's wins FDA clearance and sharpens diagnosis",
+      "original": "FDA-cleared blood test helps improve accuracy of Alzheimer's diagnosis",
+      "url": "https://medicalxpress.com/news/2026-12-fda-blood-accuracy-alzheimer-diagnosis.html",
+      "source": "medicalxpress.com",
       "paywall": false,
-      "why": "Completed technical feat restoring station cooling"
+      "why": "Cleared diagnostic that substantially improves doctors' accuracy"
     },
     {
-      "headline": "Scottish community buys £1 school and fills it with planetarium, pottery and distillery",
-      "original": "The sky's the limit - what can you do with a school that cost £1?",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "headline": "Hong Kong team achieves first fully loaded hollow core fibre field transmission",
+      "original": "World's first fully loaded C+L-band hollow-core fiber field transmission using fully commercial equipment",
+      "url": "https://techxplore.com/news/2026-12-world-fully-cl-band-hollow.html",
+      "source": "techxplore.com",
       "paywall": false,
-      "why": "British community achievement, the day's one human-interest story"
+      "why": "World first on commercial equipment, already achieved"
     },
     {
-      "headline": "Asteroid Bennu sample reveals a missing chemical ingredient for life",
-      "original": "Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life",
-      "url": "https://scitechdaily.com/asteroid-bennu-sample-reveals-a-missing-chemical-ingredient-for-life/",
-      "source": "scitechdaily.com",
+      "headline": "In Indiana, 1.3 GW Mammoth Solar complex is finished, powering 250,000 homes",
+      "original": "US developer completes 1.3 GW Mammoth Solar complex",
+      "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex/",
+      "source": "pv-magazine.com",
       "paywall": false,
-      "why": "Real discovery from returned space samples"
+      "why": "Large clean power project completed, with concrete numbers"
+    },
+    {
+      "headline": "Tyne and Wear Metro uses new machine to renew track faster",
+      "original": "Revolutionary machine expedites track renewal on Metro",
+      "url": "https://www.railadvent.co.uk/2026/12/revolutionary-machine-expedites-track-renewal-on-metro.html",
+      "source": "railadvent.co.uk",
+      "paywall": false,
+      "why": "British rail upgrade already in use, faster and more accurate"
+    },
+    {
+      "headline": "New electric harbour tug with 6 MWh battery and 7,100 hp starts work",
+      "original": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
+      "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery/",
+      "source": "electrek.co",
+      "paywall": false,
+      "why": "Record-scale electric vessel now in service"
+    },
+    {
+      "headline": "In China, first Denisovan forearm bone found in cave",
+      "original": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "source": "sciencedaily.com",
+      "paywall": false,
+      "why": "Real scientific discovery, with fossils dated to 140,000 years ago"
+    },
+    {
+      "headline": "Italian Vega C rocket launches six Italian-made radar satellites into orbit",
+      "original": "Avio’s Vega C launches all-Italian radar constellation",
+      "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+      "source": "nasaspaceflight.com",
+      "paywall": false,
+      "why": "Successful launch with a named rocket and a satellite constellation"
+    },
+    {
+      "headline": "Welsh backpacker saves three people from drowning",
+      "original": "Backpacker from Wales saves three people from drowning",
+      "url": "https://www.walesonline.co.uk/news/wales-news/backpacker-wales-saves-three-people-35093053",
+      "source": "walesonline.co.uk",
+      "paywall": false,
+      "why": "British human-interest rescue, one allowed per day"
     }
   ]
 }
