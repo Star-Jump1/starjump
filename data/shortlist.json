@@ -1,14 +1,38 @@
 {
-  "created": 1798674772,
-  "created_iso": "2026-12-30T23:52:52.298382+00:00",
+  "created": 1798760936,
+  "created_iso": "2026-12-31T23:48:56.590880+00:00",
   "items": [
     {
-      "headline": "Blood test spots three in four Alzheimer's diagnostic errors",
-      "original": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
-      "source": "sciencedaily.com",
+      "headline": "Royal Navy scraps HMS Swiftsure, first submarine reactor recycled rather than buried",
+      "original": "Britain scores first submarine reactor dismantling",
+      "url": "https://newatlas.com/military/first-submarine-reactor-dismantling/",
+      "source": "newatlas.com",
       "paywall": false,
-      "why": "FDA-cleared test with a concrete accuracy result in a medical study"
+      "why": "British world first, already done, concrete engineering achievement"
+    },
+    {
+      "headline": "Nuclear capacity under construction worldwide reaches its highest level in 35 years",
+      "original": "Global Nuclear Capacity Under Construction Hits a 35-Year High",
+      "url": "https://humanprogress.org/global-nuclear-capacity-under-construction-hits-a-35-year-high/",
+      "source": "humanprogress.org",
+      "paywall": false,
+      "why": "Concrete nuclear build-out trend with a clear number"
+    },
+    {
+      "headline": "Argentina scraps wartime rules limiting port-to-port shipping to its own flag",
+      "original": "Argentina Passes Bill Easing Port-to-Port Rules for Foreign Ships",
+      "url": "https://humanprogress.org/argentina-passes-bill-easing-port-to-port-rules-for-foreign-ships/",
+      "source": "humanprogress.org",
+      "paywall": false,
+      "why": "Red tape scrapped, freer trade, bill already passed"
+    },
+    {
+      "headline": "Wildcats breed in England for first time in a century",
+      "original": "Wildcats breed in England for first time in a century",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "paywall": false,
+      "why": "British conservation success, result already achieved"
     },
     {
       "headline": "Chinese firm Shanghai Electric builds first 25 MW offshore wind turbine",
@@ -16,71 +40,47 @@
       "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
       "source": "electrek.co",
       "paywall": false,
-      "why": "A record-class turbine has actually come off the production line"
+      "why": "Technology first, turbine already off the production line"
     },
     {
-      "headline": "Brazil's Amazon and Cerrado deforestation falls to lowest level on record",
-      "original": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
-      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "headline": "India adds record 44.7 GW of solar in 11 months, up 28%",
+      "original": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+      "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+      "source": "cleantechnica.com",
+      "paywall": false,
+      "why": "Record clean power growth with numbers"
+    },
+    {
+      "headline": "Trees absorb 25% more carbon than a century ago, tree rings show",
+      "original": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+      "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
       "source": "goodnewsnetwork.org",
       "paywall": false,
-      "why": "Record low, with a 42% fall in the Amazon"
+      "why": "Century of data across 144 species shows measurable gain"
     },
     {
-      "headline": "Butterfly numbers up 60% in area monitored since 1976",
-      "original": "Butterfly numbers booming in an 'unlikely spot'",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "headline": "China sets record 99 space launches in 2026, 66 of them commercial",
+      "original": "China Sets Records for Total and Commercial Space Launches",
+      "url": "https://humanprogress.org/china-sets-records-for-total-and-commercial-space-launches/",
+      "source": "humanprogress.org",
       "paywall": false,
-      "why": "British nature recovery backed by a long-running count"
+      "why": "Record launch numbers, concrete and already achieved"
     },
     {
-      "headline": "In China, concrete poured for second Hualong One reactor at Xuwei",
-      "original": "Construction of innovative Chinese nuclear project fully under way",
-      "url": "https://www.world-nuclear-news.org/articles/construction-of-innovative-chinese-nuclear-project-fully-under-way",
-      "source": "world-nuclear-news.org",
-      "paywall": false,
-      "why": "Nuclear construction has started, with all three reactors now being built"
-    },
-    {
-      "headline": "Nine in ten English bathing spots now rated good or excellent",
-      "original": "The bathing spots in England where you can now safely swim",
-      "url": "https://inews.co.uk/news/politics/bathing-spots-england-where-now-safely-swim-5017419",
-      "source": "i",
-      "paywall": false,
-      "why": "British water quality trend, with numbers, improving this year"
-    },
-    {
-      "headline": "In China, 300 driverless electric haul trucks work a mine around the clock",
-      "original": "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
-      "url": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
+      "headline": "In Spain, electric lorry fleet saves nearly €20 per 100 km",
+      "original": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+      "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
       "source": "electrek.co",
       "paywall": false,
-      "why": "Working technology at scale, with battery swaps under six minutes"
+      "why": "Real-world operating data on cheaper electric haulage"
     },
     {
-      "headline": "Perovskite-silicon solar cells pass 35% efficiency, reaching 35.5% this year",
-      "original": "Energy Shifts 2026: Perovskite-silicon tandems hit 35.5% efficiency",
-      "url": "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-perovskite-silicon-tandems-hit-35-5-efficiency/",
-      "source": "pv-magazine.com",
+      "headline": "FTSE 100 ends 2026 at 10,954, outpacing Wall Street",
+      "original": "FTSE 100 ends the year on a high as London outpaces Wall Street",
+      "url": "https://www.cityam.com/ftse-100-ends-the-year-on-a-high-as-london-outpaces-wall-street/",
+      "source": "City AM",
       "paywall": false,
-      "why": "Concrete efficiency record in cheaper clean power"
-    },
-    {
-      "headline": "Tyneside firm Boundless XR uses virtual reality to treat anxiety",
-      "original": "The 'Extended Reality' tech platform created on Tyneside that helps tackle mental health issues like anxiety",
-      "url": "https://www.chroniclelive.co.uk/news/north-east-news/extended-reality-tech-platform-created-35120055",
-      "source": "chroniclelive.co.uk",
-      "paywall": false,
-      "why": "British health tech already in use in clinics and homes"
-    },
-    {
-      "headline": "CMS team finds evidence of new particle family made of charm quarks",
-      "original": "A new family of exotic particles made entirely of charm quarks",
-      "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
-      "source": "phys.org",
-      "paywall": false,
-      "why": "Real physics discovery adding to the science mix"
+      "why": "British market outperformance with a concrete figure"
     }
   ]
 }
